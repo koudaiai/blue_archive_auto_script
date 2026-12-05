@@ -52,6 +52,31 @@ class Scheduler:
         td = timedelta(days=deltaDay)
         return (t.replace(hour=hour, minute=minute, second=second, microsecond=0) + td).timestamp()
 
+    @classmethod
+    def next_allowed_time(cls, event, timestamp):
+        """Skip local disabled periods; return None if they cover the whole day."""
+        periods = event['disabled_time_range']
+        # Each jump passes a period's end. Revisiting all periods means no daily gap.
+        for _ in range(len(periods) + 1):
+            date = datetime.fromtimestamp(timestamp)
+            seconds = cls.convert_to_seconds(date.hour, date.minute, date.second)
+            ends = []
+            for start_hms, end_hms in periods:
+                start = cls.convert_to_seconds(*start_hms)
+                end = cls.convert_to_seconds(*end_hms)
+                if start > end:
+                    if seconds >= start:
+                        ends.append(end + 86400)
+                    elif seconds <= end:
+                        ends.append(end)
+                elif start <= seconds <= end:
+                    ends.append(end)
+            if not ends:
+                return timestamp
+            midnight = date.replace(hour=0, minute=0, second=0, microsecond=0)
+            timestamp = (midnight + timedelta(seconds=max(ends) + 1)).timestamp()
+        return None
+
     def systole(self, task_name: str, next_time=0, force_task=False):
         if force_task or task_name == self._current_task['current_task']:
             for event in self._event_config:
@@ -77,6 +102,10 @@ class Scheduler:
                                 event['next_tick'] = time.time() + event['interval']
                             else:
                                 event['next_tick'] = time.time() + 86400
+                    allowed = self.next_allowed_time(event, event['next_tick'])
+                    # All-day-disabled tasks retain a valid timestamp and remain filtered out.
+                    if allowed is not None:
+                        event['next_tick'] = allowed
                     event['next_tick'] = int(event['next_tick'])
                     self._commit_change()
                     return datetime.fromtimestamp(event['next_tick'])
