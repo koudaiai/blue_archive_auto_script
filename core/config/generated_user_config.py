@@ -90,7 +90,7 @@ class Config:
     choose_team_method: str
     side_team_attribute: list
     preset_team_attribute: list
-    activity_sweep_task_number: int
+    activity_sweep_task_number: str
     activity_sweep_times: str
     activity_sweep_use_generic_entry: bool
     TacticalChallengeShopRefreshTime: str
