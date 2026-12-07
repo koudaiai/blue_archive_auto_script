@@ -816,6 +816,7 @@ def start_story(self):
         "reward_acquired"
     ]
     img_ends = [
+        "activity_fight-success-confirm",
         "purchase_ap_notice",
         "purchase_ap_notice-localized",
         "activity_unit-formation",
