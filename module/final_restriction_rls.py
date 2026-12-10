@@ -700,13 +700,14 @@ def select_accurate_stage(self, target_stage_index, stage_region_index):
 
 def to_page_select_stage(self, click=True):
     img_possibles = {
+        "final_restriction_rls_best-record": (640, 537),
         "final_restriction_rls_button-return-to-select-stage": (123, 123) if click else (-1, -1),
         "final_restriction_rls_state-open": (981, 578),
-        "final_restriction_rls_best-record": (640, 537)
     }
 
     rgb_end = "final-restriction-rls-select-stage"
-    co_detect(self, rgb_end, None, None,img_possibles, skip_first_screenshot=True)
+    # Refresh after settlement so a late record dialog takes priority over navigation.
+    co_detect(self, rgb_end, None, None, img_possibles, skip_first_screenshot=False)
 
 def select_stage(self, index):
     def replace_100(text):
