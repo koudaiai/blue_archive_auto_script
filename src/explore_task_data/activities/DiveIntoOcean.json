@@ -1,18 +1,4 @@
 {
-    "mission": [
-        "mystic",
-        "burst",
-        "mystic",
-        "burst",
-        "mystic",
-        "burst",
-        "mystic",
-        "burst",
-        "mystic",
-        "burst",
-        "mystic",
-        "burst"
-    ],
     "has_draw_card": false,
     "has_exchange_reward": false,
     "total_story": 11,
@@ -31,5 +17,20 @@
         20,
         20
     ],
-    "grid_tasks_challenge": []
+    "mission": [
+      "mystic",
+      "burst",
+      "mystic",
+      "burst",
+      "mystic",
+      "burst",
+      "mystic",
+      "burst",
+      "mystic",
+      "burst",
+      "mystic",
+      "burst"
+    ],
+    "grid_tasks_challenge": [
+    ]
 }
