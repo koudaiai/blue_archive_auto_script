@@ -1,4 +1,4 @@
-"""Convert native with_heart cards to shared BAAS 720p portrait templates."""
+"""Prepare lesson portraits; names are maintained in core/data/students.json."""
 import argparse
 import csv
 import io
@@ -34,11 +34,7 @@ def main():
                            np.array([229, 227, 221], np.float32) * (1 - alpha)).astype(np.uint8)
             template = cv2.resize(flat, (71, 58), interpolation=cv2.INTER_AREA)
             cv2.imwrite(str(args.output / (row['id'] + '.png')), template)
-            selected.append({k: row[k] for k in ('id', 'dev_name', 'jp_name', 'cn_name')})
-    with (args.output / 'mapping.csv').open('w', encoding='utf-8', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=['id', 'dev_name', 'jp_name', 'cn_name'])
-        writer.writeheader()
-        writer.writerows(selected)
+            selected.append(row['id'])
     heart = cv2.imread(str(args.heart_png), cv2.IMREAD_UNCHANGED)
     if heart is None or heart.shape[2] != 4:
         raise ValueError('Expected an RGBA heart icon')
