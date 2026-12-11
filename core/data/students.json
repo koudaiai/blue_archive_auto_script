@@ -21,7 +21,7 @@
       "jp_name": "アル",
       "dev_name": "Aru",
       "en_name": "Aru",
-      "portrait": "src/images/student_portraits/10000.png",
+      "portrait": "src/images/student_portraits/10000.webp",
       "bullet_type": "Explosion"
     },
     "10001": {
@@ -37,7 +37,7 @@
       "jp_name": "エイミ",
       "dev_name": "Eimi",
       "en_name": "Eimi",
-      "portrait": "src/images/student_portraits/10001.png",
+      "portrait": "src/images/student_portraits/10001.webp",
       "bullet_type": "Explosion"
     },
     "10002": {
@@ -54,7 +54,7 @@
       "jp_name": "ハルナ",
       "dev_name": "Haruna",
       "en_name": "Haruna",
-      "portrait": "src/images/student_portraits/10002.png",
+      "portrait": "src/images/student_portraits/10002.webp",
       "bullet_type": "Mystic"
     },
     "10003": {
@@ -71,7 +71,7 @@
       "jp_name": "ヒフミ",
       "dev_name": "Hihumi",
       "en_name": "Hifumi",
-      "portrait": "src/images/student_portraits/10003.png",
+      "portrait": "src/images/student_portraits/10003.webp",
       "bullet_type": "Pierce"
     },
     "10004": {
@@ -88,7 +88,7 @@
       "jp_name": "ヒナ",
       "dev_name": "Hina",
       "en_name": "Hina",
-      "portrait": "src/images/student_portraits/10004.png",
+      "portrait": "src/images/student_portraits/10004.webp",
       "bullet_type": "Explosion"
     },
     "10005": {
@@ -104,7 +104,7 @@
       "jp_name": "ホシノ",
       "dev_name": "Hoshino",
       "en_name": "Hoshino",
-      "portrait": "src/images/student_portraits/10005.png",
+      "portrait": "src/images/student_portraits/10005.webp",
       "bullet_type": "Pierce"
     },
     "10006": {
@@ -119,7 +119,7 @@
       "jp_name": "イオリ",
       "dev_name": "Iori",
       "en_name": "Iori",
-      "portrait": "src/images/student_portraits/10006.png",
+      "portrait": "src/images/student_portraits/10006.webp",
       "bullet_type": "Pierce"
     },
     "10007": {
@@ -136,7 +136,7 @@
       "jp_name": "マキ",
       "dev_name": "Maki",
       "en_name": "Maki",
-      "portrait": "src/images/student_portraits/10007.png",
+      "portrait": "src/images/student_portraits/10007.webp",
       "bullet_type": "Pierce"
     },
     "10008": {
@@ -154,7 +154,7 @@
       "jp_name": "ネル",
       "dev_name": "Neru",
       "en_name": "Neru",
-      "portrait": "src/images/student_portraits/10008.png",
+      "portrait": "src/images/student_portraits/10008.webp",
       "bullet_type": "Pierce"
     },
     "10009": {
@@ -171,7 +171,7 @@
       "jp_name": "イズミ",
       "dev_name": "Izumi",
       "en_name": "Izumi",
-      "portrait": "src/images/student_portraits/10009.png",
+      "portrait": "src/images/student_portraits/10009.webp",
       "bullet_type": "Explosion"
     },
     "10010": {
@@ -188,7 +188,7 @@
       "jp_name": "シロコ",
       "dev_name": "Shiroko",
       "en_name": "Shiroko",
-      "portrait": "src/images/student_portraits/10010.png",
+      "portrait": "src/images/student_portraits/10010.webp",
       "bullet_type": "Explosion"
     },
     "10011": {
@@ -207,7 +207,7 @@
       "jp_name": "シュン",
       "dev_name": "Shun",
       "en_name": "Shun",
-      "portrait": "src/images/student_portraits/10011.png",
+      "portrait": "src/images/student_portraits/10011.webp",
       "bullet_type": "Explosion"
     },
     "10012": {
@@ -223,7 +223,7 @@
       "jp_name": "スミレ",
       "dev_name": "Sumire",
       "en_name": "Sumire",
-      "portrait": "src/images/student_portraits/10012.png",
+      "portrait": "src/images/student_portraits/10012.webp",
       "bullet_type": "Pierce"
     },
     "10013": {
@@ -241,7 +241,7 @@
       "jp_name": "ツルギ",
       "dev_name": "Tsurugi",
       "en_name": "Tsurugi",
-      "portrait": "src/images/student_portraits/10013.png",
+      "portrait": "src/images/student_portraits/10013.webp",
       "bullet_type": "Pierce"
     },
     "10014": {
@@ -258,7 +258,7 @@
       "jp_name": "イズナ",
       "dev_name": "Izuna",
       "en_name": "Izuna",
-      "portrait": "src/images/student_portraits/10014.png",
+      "portrait": "src/images/student_portraits/10014.webp",
       "bullet_type": "Mystic"
     },
     "10015": {
@@ -275,7 +275,7 @@
       "jp_name": "アリス",
       "dev_name": "Aris",
       "en_name": "Aris",
-      "portrait": "src/images/student_portraits/10015.png",
+      "portrait": "src/images/student_portraits/10015.webp",
       "bullet_type": "Mystic"
     },
     "10016": {
@@ -290,7 +290,7 @@
       "jp_name": "ミドリ",
       "dev_name": "Midori",
       "en_name": "Midori",
-      "portrait": "src/images/student_portraits/10016.png",
+      "portrait": "src/images/student_portraits/10016.webp",
       "bullet_type": "Pierce"
     },
     "10017": {
@@ -307,7 +307,7 @@
       "jp_name": "チェリノ",
       "dev_name": "Cherino",
       "en_name": "Cherino",
-      "portrait": "src/images/student_portraits/10017.png",
+      "portrait": "src/images/student_portraits/10017.webp",
       "bullet_type": "Pierce"
     },
     "10018": {
@@ -321,7 +321,7 @@
       "jp_name": "ユズ",
       "dev_name": "Yuzu",
       "en_name": "Yuzu",
-      "portrait": "src/images/student_portraits/10018.png",
+      "portrait": "src/images/student_portraits/10018.webp",
       "bullet_type": "Pierce"
     },
     "10019": {
@@ -335,7 +335,7 @@
       "jp_name": "アズサ",
       "dev_name": "Azusa",
       "en_name": "Azusa",
-      "portrait": "src/images/student_portraits/10019.png",
+      "portrait": "src/images/student_portraits/10019.webp",
       "bullet_type": "Explosion"
     },
     "10020": {
@@ -350,7 +350,7 @@
       "jp_name": "コハル",
       "dev_name": "Koharu",
       "en_name": "Koharu",
-      "portrait": "src/images/student_portraits/10020.png",
+      "portrait": "src/images/student_portraits/10020.webp",
       "bullet_type": "Explosion"
     },
     "10021": {
@@ -407,7 +407,7 @@
       "jp_name": "アズサ（水着）",
       "dev_name": "Azusa_Swimsuit",
       "en_name": "Azusa (Swimsuit)",
-      "portrait": "src/images/student_portraits/10021.png",
+      "portrait": "src/images/student_portraits/10021.webp",
       "bullet_type": "Mystic"
     },
     "10022": {
@@ -486,7 +486,7 @@
       "jp_name": "ヒナ（水着）",
       "dev_name": "CH0063",
       "en_name": "Hina (Swimsuit)",
-      "portrait": "src/images/student_portraits/10022.png",
+      "portrait": "src/images/student_portraits/10022.webp",
       "bullet_type": "Explosion"
     },
     "10023": {
@@ -549,7 +549,7 @@
       "jp_name": "イオリ（水着）",
       "dev_name": "CH0064",
       "en_name": "Iori (Swimsuit)",
-      "portrait": "src/images/student_portraits/10023.png",
+      "portrait": "src/images/student_portraits/10023.webp",
       "bullet_type": "Explosion"
     },
     "10024": {
@@ -628,7 +628,7 @@
       "jp_name": "シロコ（ライディング）",
       "dev_name": "Shiroko_RidingSuit",
       "en_name": "Shiroko (Cycling)",
-      "portrait": "src/images/student_portraits/10024.png",
+      "portrait": "src/images/student_portraits/10024.webp",
       "bullet_type": "Mystic"
     },
     "10025": {
@@ -745,7 +745,7 @@
       "jp_name": "シュン（幼女）",
       "dev_name": "CH0066",
       "en_name": "Shun (Small)",
-      "portrait": "src/images/student_portraits/10025.png",
+      "portrait": "src/images/student_portraits/10025.webp",
       "bullet_type": "Explosion"
     },
     "10026": {
@@ -853,7 +853,7 @@
       "jp_name": "ネル（バニーガール）",
       "dev_name": "CH0101",
       "en_name": "Neru (Bunny)",
-      "portrait": "src/images/student_portraits/10026.png",
+      "portrait": "src/images/student_portraits/10026.webp",
       "bullet_type": "Explosion"
     },
     "10027": {
@@ -951,7 +951,7 @@
       "jp_name": "カリン（バニーガール）",
       "dev_name": "CH0100",
       "en_name": "Karin (Bunny)",
-      "portrait": "src/images/student_portraits/10027.png",
+      "portrait": "src/images/student_portraits/10027.webp",
       "bullet_type": "Mystic"
     },
     "10028": {
@@ -1038,7 +1038,7 @@
       "jp_name": "アスナ（バニーガール）",
       "dev_name": "CH0098",
       "en_name": "Asuna (Bunny)",
-      "portrait": "src/images/student_portraits/10028.png",
+      "portrait": "src/images/student_portraits/10028.webp",
       "bullet_type": "Mystic"
     },
     "10029": {
@@ -1052,7 +1052,7 @@
       "jp_name": "ナツ",
       "dev_name": "CH0155",
       "en_name": "Natsu",
-      "portrait": "src/images/student_portraits/10029.png",
+      "portrait": "src/images/student_portraits/10029.webp",
       "bullet_type": "Mystic"
     },
     "10030": {
@@ -1087,7 +1087,7 @@
       "jp_name": "チナツ（温泉）",
       "dev_name": "CH0163",
       "en_name": "Chinatsu (Hot Spring)",
-      "portrait": "src/images/student_portraits/10030.png",
+      "portrait": "src/images/student_portraits/10030.webp",
       "bullet_type": "Mystic"
     },
     "10031": {
@@ -1190,7 +1190,7 @@
       "jp_name": "アル（正月）",
       "dev_name": "Aru_Newyear",
       "en_name": "Aru (New Year)",
-      "portrait": "src/images/student_portraits/10031.png",
+      "portrait": "src/images/student_portraits/10031.webp",
       "bullet_type": "Pierce"
     },
     "10032": {
@@ -1277,7 +1277,7 @@
       "jp_name": "ムツキ（正月）",
       "dev_name": "Mutsuki_Newyear",
       "en_name": "Mutsuki (New Year)",
-      "portrait": "src/images/student_portraits/10032.png",
+      "portrait": "src/images/student_portraits/10032.webp",
       "bullet_type": "Mystic"
     },
     "10033": {
@@ -1294,7 +1294,7 @@
       "jp_name": "ワカモ",
       "dev_name": "Wakamo",
       "en_name": "Wakamo",
-      "portrait": "src/images/student_portraits/10033.png",
+      "portrait": "src/images/student_portraits/10033.webp",
       "bullet_type": "Mystic"
     },
     "10034": {
@@ -1309,7 +1309,7 @@
       "jp_name": "ミモリ",
       "dev_name": "Mimori",
       "en_name": "Mimori",
-      "portrait": "src/images/student_portraits/10034.png",
+      "portrait": "src/images/student_portraits/10034.webp",
       "bullet_type": "Mystic"
     },
     "10035": {
@@ -1325,7 +1325,7 @@
       "jp_name": "ウイ",
       "dev_name": "CH0169",
       "en_name": "Ui",
-      "portrait": "src/images/student_portraits/10035.png",
+      "portrait": "src/images/student_portraits/10035.webp",
       "bullet_type": "Explosion"
     },
     "10036": {
@@ -1339,7 +1339,7 @@
       "jp_name": "ヒナタ",
       "dev_name": "Hinata",
       "en_name": "Hinata",
-      "portrait": "src/images/student_portraits/10036.png",
+      "portrait": "src/images/student_portraits/10036.webp",
       "bullet_type": "Mystic"
     },
     "10037": {
@@ -1357,7 +1357,7 @@
       "jp_name": "マリナ",
       "dev_name": "Marina",
       "en_name": "Marina",
-      "portrait": "src/images/student_portraits/10037.png",
+      "portrait": "src/images/student_portraits/10037.webp",
       "bullet_type": "Pierce"
     },
     "10038": {
@@ -1372,7 +1372,7 @@
       "jp_name": "ミヤコ",
       "dev_name": "miyako",
       "en_name": "Miyako",
-      "portrait": "src/images/student_portraits/10038.png",
+      "portrait": "src/images/student_portraits/10038.webp",
       "bullet_type": "Pierce"
     },
     "10039": {
@@ -1387,7 +1387,7 @@
       "jp_name": "ミユ",
       "dev_name": "CH0145",
       "en_name": "Miyu",
-      "portrait": "src/images/student_portraits/10039.png",
+      "portrait": "src/images/student_portraits/10039.webp",
       "bullet_type": "Pierce"
     },
     "10040": {
@@ -1401,7 +1401,7 @@
       "jp_name": "ツクヨ",
       "dev_name": "CH0114",
       "en_name": "Tsukuyo",
-      "portrait": "src/images/student_portraits/10040.png",
+      "portrait": "src/images/student_portraits/10040.webp",
       "bullet_type": "Mystic"
     },
     "10041": {
@@ -1415,7 +1415,7 @@
       "jp_name": "ミサキ",
       "dev_name": "Misaki",
       "en_name": "Misaki",
-      "portrait": "src/images/student_portraits/10041.png",
+      "portrait": "src/images/student_portraits/10041.webp",
       "bullet_type": "Explosion"
     },
     "10042": {
@@ -1432,7 +1432,7 @@
       "jp_name": "アツコ",
       "dev_name": "Atsuko",
       "en_name": "Atsuko",
-      "portrait": "src/images/student_portraits/10042.png",
+      "portrait": "src/images/student_portraits/10042.webp",
       "bullet_type": "Explosion"
     },
     "10043": {
@@ -1519,7 +1519,7 @@
       "jp_name": "ワカモ（水着）",
       "dev_name": "CH0175",
       "en_name": "Wakamo (Swimsuit)",
-      "portrait": "src/images/student_portraits/10043.png",
+      "portrait": "src/images/student_portraits/10043.webp",
       "bullet_type": "Pierce"
     },
     "10044": {
@@ -1598,7 +1598,7 @@
       "jp_name": "ノノミ（水着）",
       "dev_name": "CH0092",
       "en_name": "Nonomi (Swimsuit)",
-      "portrait": "src/images/student_portraits/10044.png",
+      "portrait": "src/images/student_portraits/10044.webp",
       "bullet_type": "Explosion"
     },
     "10045": {
@@ -1669,7 +1669,7 @@
       "jp_name": "ホシノ（水着）",
       "dev_name": "Hoshino_Swimsuit",
       "en_name": "Hoshino (Swimsuit)",
-      "portrait": "src/images/student_portraits/10045.png",
+      "portrait": "src/images/student_portraits/10045.webp",
       "bullet_type": "Explosion"
     },
     "10046": {
@@ -1748,7 +1748,7 @@
       "jp_name": "イズナ（水着）",
       "dev_name": "CH0179",
       "en_name": "Izuna (Swimsuit)",
-      "portrait": "src/images/student_portraits/10046.png",
+      "portrait": "src/images/student_portraits/10046.webp",
       "bullet_type": "Mystic"
     },
     "10047": {
@@ -1819,7 +1819,7 @@
       "jp_name": "チセ（水着）",
       "dev_name": "CH0178",
       "en_name": "Chise (Swimsuit)",
-      "portrait": "src/images/student_portraits/10047.png",
+      "portrait": "src/images/student_portraits/10047.webp",
       "bullet_type": "Mystic"
     },
     "10048": {
@@ -1832,7 +1832,7 @@
       "jp_name": "サオリ",
       "dev_name": "Saori",
       "en_name": "Saori",
-      "portrait": "src/images/student_portraits/10048.png",
+      "portrait": "src/images/student_portraits/10048.webp",
       "bullet_type": "Explosion"
     },
     "10049": {
@@ -1846,7 +1846,7 @@
       "jp_name": "カズサ",
       "dev_name": "Kazusa",
       "en_name": "Kazusa",
-      "portrait": "src/images/student_portraits/10049.png",
+      "portrait": "src/images/student_portraits/10049.webp",
       "bullet_type": "Pierce"
     },
     "10050": {
@@ -1868,7 +1868,7 @@
       "jp_name": "ココナ",
       "dev_name": "CH0137",
       "en_name": "Kokona",
-      "portrait": "src/images/student_portraits/10050.png",
+      "portrait": "src/images/student_portraits/10050.webp",
       "bullet_type": "Pierce"
     },
     "10051": {
@@ -1966,7 +1966,7 @@
       "jp_name": "ウタハ（応援団）",
       "dev_name": "CH0182",
       "en_name": "Utaha (Cheer Squad)",
-      "portrait": "src/images/student_portraits/10051.png",
+      "portrait": "src/images/student_portraits/10051.webp",
       "bullet_type": "Mystic"
     },
     "10052": {
@@ -1980,7 +1980,7 @@
       "jp_name": "ノア",
       "dev_name": "CH0095",
       "en_name": "Noa",
-      "portrait": "src/images/student_portraits/10052.png",
+      "portrait": "src/images/student_portraits/10052.webp",
       "bullet_type": "Mystic"
     },
     "10053": {
@@ -2098,7 +2098,7 @@
       "jp_name": "ユウカ（体操服）",
       "dev_name": "CH0184",
       "en_name": "Yuuka (Track)",
-      "portrait": "src/images/student_portraits/10053.png",
+      "portrait": "src/images/student_portraits/10053.webp",
       "bullet_type": "Mystic"
     },
     "10054": {
@@ -2176,7 +2176,7 @@
       "jp_name": "マリー（体操服）",
       "dev_name": "CH0186",
       "en_name": "Mari (Track)",
-      "portrait": "src/images/student_portraits/10054.png",
+      "portrait": "src/images/student_portraits/10054.webp",
       "bullet_type": "Mystic"
     },
     "10055": {
@@ -2190,7 +2190,7 @@
       "jp_name": "シグレ",
       "dev_name": "Shigure",
       "en_name": "Shigure",
-      "portrait": "src/images/student_portraits/10055.png",
+      "portrait": "src/images/student_portraits/10055.webp",
       "bullet_type": "Explosion"
     },
     "10056": {
@@ -2277,7 +2277,7 @@
       "jp_name": "セリナ（クリスマス）",
       "dev_name": "CH0194",
       "en_name": "Serina (Christmas)",
-      "portrait": "src/images/student_portraits/10056.png",
+      "portrait": "src/images/student_portraits/10056.webp",
       "bullet_type": "Pierce"
     },
     "10057": {
@@ -2357,7 +2357,7 @@
       "jp_name": "ハルナ（正月）",
       "dev_name": "CH0191",
       "en_name": "Haruna (New Year)",
-      "portrait": "src/images/student_portraits/10057.png",
+      "portrait": "src/images/student_portraits/10057.webp",
       "bullet_type": "Explosion"
     },
     "10058": {
@@ -2374,7 +2374,7 @@
       "jp_name": "ミネ",
       "dev_name": "CH0152",
       "en_name": "Mine",
-      "portrait": "src/images/student_portraits/10058.png",
+      "portrait": "src/images/student_portraits/10058.webp",
       "bullet_type": "Explosion"
     },
     "10059": {
@@ -2389,7 +2389,7 @@
       "jp_name": "ミカ",
       "dev_name": "CH0069",
       "en_name": "Mika",
-      "portrait": "src/images/student_portraits/10059.png",
+      "portrait": "src/images/student_portraits/10059.webp",
       "bullet_type": "Pierce"
     },
     "10060": {
@@ -2407,7 +2407,7 @@
       "jp_name": "メグ",
       "dev_name": "CH0088",
       "en_name": "Megu",
-      "portrait": "src/images/student_portraits/10060.png",
+      "portrait": "src/images/student_portraits/10060.webp",
       "bullet_type": "Explosion"
     },
     "10061": {
@@ -2423,7 +2423,7 @@
       "jp_name": "サクラコ",
       "dev_name": "Sakurako",
       "en_name": "Sakurako",
-      "portrait": "src/images/student_portraits/10061.png",
+      "portrait": "src/images/student_portraits/10061.webp",
       "bullet_type": "Mystic"
     },
     "10062": {
@@ -2436,7 +2436,7 @@
       "jp_name": "トキ",
       "dev_name": "CH0187",
       "en_name": "Toki",
-      "portrait": "src/images/student_portraits/10062.png",
+      "portrait": "src/images/student_portraits/10062.webp",
       "bullet_type": "Explosion"
     },
     "10063": {
@@ -2449,7 +2449,7 @@
       "jp_name": "コユキ",
       "dev_name": "CH0198",
       "en_name": "Koyuki",
-      "portrait": "src/images/student_portraits/10063.png",
+      "portrait": "src/images/student_portraits/10063.webp",
       "bullet_type": "Mystic"
     },
     "10064": {
@@ -2520,7 +2520,7 @@
       "jp_name": "カヨコ（正月）",
       "dev_name": "CH0086",
       "en_name": "Kayoko (New Year)",
-      "portrait": "src/images/student_portraits/10064.png",
+      "portrait": "src/images/student_portraits/10064.webp",
       "bullet_type": "Mystic"
     },
     "10065": {
@@ -2533,7 +2533,7 @@
       "jp_name": "カホ",
       "dev_name": "CH0107",
       "en_name": "Kaho",
-      "portrait": "src/images/student_portraits/10065.png",
+      "portrait": "src/images/student_portraits/10065.webp",
       "bullet_type": "Mystic"
     },
     "10066": {
@@ -2589,7 +2589,7 @@
       "jp_name": "アリス（メイド）",
       "dev_name": "CH0200",
       "en_name": "Aris (Maid)",
-      "portrait": "src/images/student_portraits/10066.png",
+      "portrait": "src/images/student_portraits/10066.webp",
       "bullet_type": "Mystic"
     },
     "10067": {
@@ -2666,7 +2666,7 @@
       "jp_name": "トキ（バニーガール）",
       "dev_name": "CH0211",
       "en_name": "Toki (Bunny)",
-      "portrait": "src/images/student_portraits/10067.png",
+      "portrait": "src/images/student_portraits/10067.webp",
       "bullet_type": "Explosion"
     },
     "10068": {
@@ -2680,7 +2680,7 @@
       "jp_name": "レイサ",
       "dev_name": "CH0167",
       "en_name": "Reisa",
-      "portrait": "src/images/student_portraits/10068.png",
+      "portrait": "src/images/student_portraits/10068.webp",
       "bullet_type": "Pierce"
     },
     "10069": {
@@ -2698,7 +2698,7 @@
       "jp_name": "ルミ",
       "dev_name": "CH0135",
       "en_name": "Rumi",
-      "portrait": "src/images/student_portraits/10069.png",
+      "portrait": "src/images/student_portraits/10069.webp",
       "bullet_type": "Explosion"
     },
     "10070": {
@@ -2715,7 +2715,7 @@
       "jp_name": "ミナ",
       "dev_name": "CH0138",
       "en_name": "Mina",
-      "portrait": "src/images/student_portraits/10070.png",
+      "portrait": "src/images/student_portraits/10070.webp",
       "bullet_type": "Explosion"
     },
     "10071": {
@@ -2778,7 +2778,7 @@
       "jp_name": "ミヤコ（水着）",
       "dev_name": "CH0215",
       "en_name": "Miyako (Swimsuit)",
-      "portrait": "src/images/student_portraits/10071.png",
+      "portrait": "src/images/student_portraits/10071.webp",
       "bullet_type": "Explosion"
     },
     "10072": {
@@ -2857,7 +2857,7 @@
       "jp_name": "サキ（水着）",
       "dev_name": "CH0217",
       "en_name": "Saki (Swimsuit)",
-      "portrait": "src/images/student_portraits/10072.png",
+      "portrait": "src/images/student_portraits/10072.webp",
       "bullet_type": "Explosion"
     },
     "10073": {
@@ -2944,7 +2944,7 @@
       "jp_name": "ウイ（水着）",
       "dev_name": "CH0204",
       "en_name": "Ui (Swimsuit)",
-      "portrait": "src/images/student_portraits/10073.png",
+      "portrait": "src/images/student_portraits/10073.webp",
       "bullet_type": "Pierce"
     },
     "10074": {
@@ -2999,7 +2999,7 @@
       "jp_name": "ハナコ（水着）",
       "dev_name": "CH0209",
       "en_name": "Hanako (Swimsuit)",
-      "portrait": "src/images/student_portraits/10074.png",
+      "portrait": "src/images/student_portraits/10074.webp",
       "bullet_type": "Sonic"
     },
     "10075": {
@@ -3017,7 +3017,7 @@
       "jp_name": "メル",
       "dev_name": "CH0124",
       "en_name": "Meru",
-      "portrait": "src/images/student_portraits/10075.png",
+      "portrait": "src/images/student_portraits/10075.webp",
       "bullet_type": "Pierce"
     },
     "10076": {
@@ -3155,7 +3155,7 @@
       "jp_name": "コトリ（応援団）",
       "dev_name": "CH0185",
       "en_name": "Kotori (Cheer Squad)",
-      "portrait": "src/images/student_portraits/10076.png",
+      "portrait": "src/images/student_portraits/10076.webp",
       "bullet_type": "Explosion"
     },
     "10077": {
@@ -3168,7 +3168,7 @@
       "jp_name": "イチカ",
       "dev_name": "CH0071",
       "en_name": "Ichika",
-      "portrait": "src/images/student_portraits/10077.png",
+      "portrait": "src/images/student_portraits/10077.webp",
       "bullet_type": "Sonic"
     },
     "10078": {
@@ -3181,7 +3181,7 @@
       "jp_name": "カスミ",
       "dev_name": "CH0089",
       "en_name": "Kasumi",
-      "portrait": "src/images/student_portraits/10078.png",
+      "portrait": "src/images/student_portraits/10078.webp",
       "bullet_type": "Sonic"
     },
     "10079": {
@@ -3193,7 +3193,7 @@
       "jp_name": "御坂美琴",
       "dev_name": "CH9998",
       "en_name": "Misaka Mikoto",
-      "portrait": "src/images/student_portraits/10079.png",
+      "portrait": "src/images/student_portraits/10079.webp",
       "bullet_type": "Pierce"
     },
     "10080": {
@@ -3205,7 +3205,7 @@
       "jp_name": "食蜂操祈",
       "dev_name": "CH9997",
       "en_name": "Shokuhou Misaki",
-      "portrait": "src/images/student_portraits/10080.png",
+      "portrait": "src/images/student_portraits/10080.webp",
       "bullet_type": "Explosion"
     },
     "10081": {
@@ -3224,7 +3224,7 @@
       "jp_name": "ユカリ",
       "dev_name": "CH0161",
       "en_name": "Yukari",
-      "portrait": "src/images/student_portraits/10081.png",
+      "portrait": "src/images/student_portraits/10081.webp",
       "bullet_type": "Sonic"
     },
     "10082": {
@@ -3237,7 +3237,7 @@
       "jp_name": "レンゲ",
       "dev_name": "CH0224",
       "en_name": "Renge",
-      "portrait": "src/images/student_portraits/10082.png",
+      "portrait": "src/images/student_portraits/10082.webp",
       "bullet_type": "Sonic"
     },
     "10083": {
@@ -3250,7 +3250,7 @@
       "jp_name": "キキョウ",
       "dev_name": "CH0225",
       "en_name": "Kikyou",
-      "portrait": "src/images/student_portraits/10083.png",
+      "portrait": "src/images/student_portraits/10083.webp",
       "bullet_type": "Sonic"
     },
     "10084": {
@@ -3310,7 +3310,7 @@
       "jp_name": "コタマ（キャンプ）",
       "dev_name": "CH0232",
       "en_name": "Kotama (Camp)",
-      "portrait": "src/images/student_portraits/10084.png",
+      "portrait": "src/images/student_portraits/10084.webp",
       "bullet_type": "Pierce"
     },
     "10085": {
@@ -3370,7 +3370,7 @@
       "jp_name": "ハレ（キャンプ）",
       "dev_name": "CH0233",
       "en_name": "Hare (Camp)",
-      "portrait": "src/images/student_portraits/10085.png",
+      "portrait": "src/images/student_portraits/10085.webp",
       "bullet_type": "Explosion"
     },
     "10086": {
@@ -3432,7 +3432,7 @@
       "jp_name": "ヒナ（ドレス）",
       "dev_name": "CH0230",
       "en_name": "Hina (Dress)",
-      "portrait": "src/images/student_portraits/10086.png",
+      "portrait": "src/images/student_portraits/10086.webp",
       "bullet_type": "Explosion"
     },
     "10087": {
@@ -3483,7 +3483,7 @@
       "jp_name": "アコ（ドレス）",
       "dev_name": "CH0231",
       "en_name": "Ako (Dress)",
-      "portrait": "src/images/student_portraits/10087.png",
+      "portrait": "src/images/student_portraits/10087.webp",
       "bullet_type": "Explosion"
     },
     "10088": {
@@ -3539,7 +3539,7 @@
       "jp_name": "カヨコ（ドレス）",
       "dev_name": "CH0239",
       "en_name": "Kayoko (Dress)",
-      "portrait": "src/images/student_portraits/10088.png",
+      "portrait": "src/images/student_portraits/10088.webp",
       "bullet_type": "Pierce"
     },
     "10089": {
@@ -3621,7 +3621,7 @@
       "jp_name": "アル（ドレス）",
       "dev_name": "CH0240",
       "en_name": "Aru (Dress)",
-      "portrait": "src/images/student_portraits/10089.png",
+      "portrait": "src/images/student_portraits/10089.webp",
       "bullet_type": "Pierce"
     },
     "10090": {
@@ -3637,7 +3637,7 @@
       "jp_name": "ウミカ",
       "dev_name": "CH0110",
       "en_name": "Umika",
-      "portrait": "src/images/student_portraits/10090.png",
+      "portrait": "src/images/student_portraits/10090.webp",
       "bullet_type": "Mystic"
     },
     "10091": {
@@ -3700,7 +3700,7 @@
       "jp_name": "カズサ（バンド）",
       "dev_name": "CH0250",
       "en_name": "Kazusa (Band)",
-      "portrait": "src/images/student_portraits/10091.png",
+      "portrait": "src/images/student_portraits/10091.webp",
       "bullet_type": "Explosion"
     },
     "10092": {
@@ -3775,7 +3775,7 @@
       "jp_name": "ヨシミ（バンド）",
       "dev_name": "CH0220",
       "en_name": "Yoshimi (Band)",
-      "portrait": "src/images/student_portraits/10092.png",
+      "portrait": "src/images/student_portraits/10092.webp",
       "bullet_type": "Explosion"
     },
     "10093": {
@@ -3789,7 +3789,7 @@
       "jp_name": "キララ",
       "dev_name": "kirara",
       "en_name": "Kirara",
-      "portrait": "src/images/student_portraits/10093.png",
+      "portrait": "src/images/student_portraits/10093.webp",
       "bullet_type": "Sonic"
     },
     "10094": {
@@ -3850,7 +3850,7 @@
       "jp_name": "モモイ（メイド）",
       "dev_name": "CH0201",
       "en_name": "Momoi (Maid)",
-      "portrait": "src/images/student_portraits/10094.png",
+      "portrait": "src/images/student_portraits/10094.webp",
       "bullet_type": "Sonic"
     },
     "10095": {
@@ -3899,7 +3899,7 @@
       "jp_name": "ミドリ（メイド）",
       "dev_name": "CH0202",
       "en_name": "Midori (Maid)",
-      "portrait": "src/images/student_portraits/10095.png",
+      "portrait": "src/images/student_portraits/10095.webp",
       "bullet_type": "Sonic"
     },
     "10096": {
@@ -3994,7 +3994,7 @@
       "jp_name": "カンナ（水着）",
       "dev_name": "CH0260",
       "en_name": "Kanna (Swimsuit)",
-      "portrait": "src/images/student_portraits/10096.png",
+      "portrait": "src/images/student_portraits/10096.webp",
       "bullet_type": "Explosion"
     },
     "10097": {
@@ -4057,7 +4057,7 @@
       "jp_name": "モエ（水着）",
       "dev_name": "CH0216",
       "en_name": "Moe (Swimsuit)",
-      "portrait": "src/images/student_portraits/10097.png",
+      "portrait": "src/images/student_portraits/10097.webp",
       "bullet_type": "Sonic"
     },
     "10098": {
@@ -4160,7 +4160,7 @@
       "jp_name": "ホシノ（臨戦）",
       "dev_name": "CH0258_02",
       "en_name": "Hoshino (Armed)",
-      "portrait": "src/images/student_portraits/10098.png",
+      "portrait": "src/images/student_portraits/10098.webp",
       "bullet_type": "Mystic"
     },
     "10099": {
@@ -4263,7 +4263,7 @@
       "jp_name": "ホシノ（臨戦）",
       "dev_name": "CH0258_01",
       "en_name": "Hoshino (Armed)",
-      "portrait": "src/images/student_portraits/10099.png",
+      "portrait": "src/images/student_portraits/10099.webp",
       "bullet_type": "Mystic",
       "lesson_id": "10098"
     },
@@ -4278,7 +4278,7 @@
       "jp_name": "シロコ＊テラー",
       "dev_name": "CH0263",
       "en_name": "Shiroko*Terror",
-      "portrait": "src/images/student_portraits/10100.png",
+      "portrait": "src/images/student_portraits/10100.webp",
       "bullet_type": "Mystic"
     },
     "10101": {
@@ -4333,7 +4333,7 @@
       "jp_name": "サオリ（水着）",
       "dev_name": "CH0266",
       "en_name": "Saori (Swimsuit)",
-      "portrait": "src/images/student_portraits/10101.png",
+      "portrait": "src/images/student_portraits/10101.webp",
       "bullet_type": "Mystic"
     },
     "10102": {
@@ -4388,7 +4388,7 @@
       "jp_name": "ヒヨリ（水着）",
       "dev_name": "CH0269",
       "en_name": "Hiyori (Swimsuit)",
-      "portrait": "src/images/student_portraits/10102.png",
+      "portrait": "src/images/student_portraits/10102.webp",
       "bullet_type": "Pierce"
     },
     "10103": {
@@ -4461,7 +4461,7 @@
       "jp_name": "マリナ（チーパオ）",
       "dev_name": "CH0270",
       "en_name": "Marina (Qipao)",
-      "portrait": "src/images/student_portraits/10103.png",
+      "portrait": "src/images/student_portraits/10103.webp",
       "bullet_type": "Pierce"
     },
     "10104": {
@@ -4475,7 +4475,7 @@
       "jp_name": "レイジョ",
       "dev_name": "reizyo",
       "en_name": "Reijo",
-      "portrait": "src/images/student_portraits/10104.png",
+      "portrait": "src/images/student_portraits/10104.webp",
       "bullet_type": "Mystic"
     },
     "10105": {
@@ -4527,7 +4527,7 @@
       "jp_name": "マリー（アイドル）",
       "dev_name": "CH0273",
       "en_name": "Mari (Pop Idol)",
-      "portrait": "src/images/student_portraits/10105.png",
+      "portrait": "src/images/student_portraits/10105.webp",
       "bullet_type": "Explosion"
     },
     "10106": {
@@ -4584,7 +4584,7 @@
       "jp_name": "サクラコ（アイドル）",
       "dev_name": "CH0274",
       "en_name": "Sakurako (Pop Idol)",
-      "portrait": "src/images/student_portraits/10106.png",
+      "portrait": "src/images/student_portraits/10106.webp",
       "bullet_type": "Explosion"
     },
     "10107": {
@@ -4599,7 +4599,7 @@
       "jp_name": "チアキ",
       "dev_name": "CH0238",
       "en_name": "Chiaki",
-      "portrait": "src/images/student_portraits/10107.png",
+      "portrait": "src/images/student_portraits/10107.webp",
       "bullet_type": "Sonic"
     },
     "10108": {
@@ -4673,7 +4673,7 @@
       "jp_name": "ユウカ（パジャマ）",
       "dev_name": "CH0284",
       "en_name": "Yuuka (Pajamas)",
-      "portrait": "src/images/student_portraits/10108.png",
+      "portrait": "src/images/student_portraits/10108.webp",
       "bullet_type": "Explosion"
     },
     "10109": {
@@ -4723,7 +4723,7 @@
       "jp_name": "ノア（パジャマ）",
       "dev_name": "CH0285",
       "en_name": "Noa (Pajamas)",
-      "portrait": "src/images/student_portraits/10109.png",
+      "portrait": "src/images/student_portraits/10109.webp",
       "bullet_type": "Pierce"
     },
     "10110": {
@@ -4736,7 +4736,7 @@
       "jp_name": "セイア",
       "dev_name": "CH0070",
       "en_name": "Seia",
-      "portrait": "src/images/student_portraits/10110.png",
+      "portrait": "src/images/student_portraits/10110.webp",
       "bullet_type": "Pierce"
     },
     "10111": {
@@ -4785,7 +4785,7 @@
       "jp_name": "ネル（制服）",
       "dev_name": "CH0280",
       "en_name": "Neru (School)",
-      "portrait": "src/images/student_portraits/10111.png",
+      "portrait": "src/images/student_portraits/10111.webp",
       "bullet_type": "Pierce"
     },
     "10112": {
@@ -4826,7 +4826,7 @@
       "jp_name": "アスナ（制服）",
       "dev_name": "CH0281",
       "en_name": "Asuna (School)",
-      "portrait": "src/images/student_portraits/10112.png",
+      "portrait": "src/images/student_portraits/10112.webp",
       "bullet_type": "Explosion"
     },
     "10113": {
@@ -4881,7 +4881,7 @@
       "jp_name": "セナ（私服）",
       "dev_name": "CH0082",
       "en_name": "Sena (Casual)",
-      "portrait": "src/images/student_portraits/10113.png",
+      "portrait": "src/images/student_portraits/10113.webp",
       "bullet_type": "Sonic"
     },
     "10114": {
@@ -4944,7 +4944,7 @@
       "jp_name": "ジュリ（アルバイト）",
       "dev_name": "CH0286",
       "en_name": "Juri (Part-Timer)",
-      "portrait": "src/images/student_portraits/10114.png",
+      "portrait": "src/images/student_portraits/10114.webp",
       "bullet_type": "Mystic"
     },
     "10115": {
@@ -4957,7 +4957,7 @@
       "jp_name": "レイ",
       "dev_name": "CH0245",
       "en_name": "Rei",
-      "portrait": "src/images/student_portraits/10115.png",
+      "portrait": "src/images/student_portraits/10115.webp",
       "bullet_type": "Sonic"
     },
     "10116": {
@@ -5000,7 +5000,7 @@
       "jp_name": "サオリ（ドレス）",
       "dev_name": "CH0259",
       "en_name": "Saori (Dress)",
-      "portrait": "src/images/student_portraits/10116.png",
+      "portrait": "src/images/student_portraits/10116.webp",
       "bullet_type": "Sonic"
     },
     "10117": {
@@ -5013,7 +5013,7 @@
       "jp_name": "ヒカリ",
       "dev_name": "CH0242",
       "en_name": "Hikari",
-      "portrait": "src/images/student_portraits/10117.png",
+      "portrait": "src/images/student_portraits/10117.webp",
       "bullet_type": "Sonic"
     },
     "10118": {
@@ -5026,7 +5026,7 @@
       "jp_name": "ノゾミ",
       "dev_name": "CH0243",
       "en_name": "Nozomi",
-      "portrait": "src/images/student_portraits/10118.png",
+      "portrait": "src/images/student_portraits/10118.webp",
       "bullet_type": "Sonic"
     },
     "10119": {
@@ -5039,7 +5039,7 @@
       "jp_name": "ナグサ",
       "dev_name": "CH0222",
       "en_name": "Nagusa",
-      "portrait": "src/images/student_portraits/10119.png",
+      "portrait": "src/images/student_portraits/10119.webp",
       "bullet_type": "Sonic"
     },
     "10120": {
@@ -5088,7 +5088,7 @@
       "jp_name": "ナツ（バンド）",
       "dev_name": "CH0221",
       "en_name": "Natsu (Band)",
-      "portrait": "src/images/student_portraits/10120.png",
+      "portrait": "src/images/student_portraits/10120.webp",
       "bullet_type": "Explosion"
     },
     "10121": {
@@ -5191,7 +5191,7 @@
       "jp_name": "ユカリ（水着）",
       "dev_name": "CH0301",
       "en_name": "Yukari (Swimsuit)",
-      "portrait": "src/images/student_portraits/10121.png",
+      "portrait": "src/images/student_portraits/10121.webp",
       "bullet_type": "Pierce"
     },
     "10122": {
@@ -5262,7 +5262,7 @@
       "jp_name": "ミカ（水着）",
       "dev_name": "CH0294",
       "en_name": "Mika (Swimsuit)",
-      "portrait": "src/images/student_portraits/10122.png",
+      "portrait": "src/images/student_portraits/10122.webp",
       "bullet_type": "Sonic"
     },
     "10123": {
@@ -5317,7 +5317,7 @@
       "jp_name": "セイア（水着）",
       "dev_name": "CH0295",
       "en_name": "Seia (Swimsuit)",
-      "portrait": "src/images/student_portraits/10123.png",
+      "portrait": "src/images/student_portraits/10123.webp",
       "bullet_type": "Pierce"
     },
     "10124": {
@@ -5388,7 +5388,7 @@
       "jp_name": "ハスミ（水着）",
       "dev_name": "CH0291",
       "en_name": "Hasumi (Swimsuit)",
-      "portrait": "src/images/student_portraits/10124.png",
+      "portrait": "src/images/student_portraits/10124.webp",
       "bullet_type": "Pierce"
     },
     "10125": {
@@ -5401,7 +5401,7 @@
       "jp_name": "エリ",
       "dev_name": "CH0304",
       "en_name": "Eri",
-      "portrait": "src/images/student_portraits/10125.png",
+      "portrait": "src/images/student_portraits/10125.webp",
       "bullet_type": "Sonic"
     },
     "10126": {
@@ -5414,7 +5414,7 @@
       "jp_name": "カノエ",
       "dev_name": "CH0306",
       "en_name": "Kanoe",
-      "portrait": "src/images/student_portraits/10126.png",
+      "portrait": "src/images/student_portraits/10126.webp",
       "bullet_type": "Mystic"
     },
     "10127": {
@@ -5427,7 +5427,7 @@
       "jp_name": "ミヨ",
       "dev_name": "CH0317",
       "en_name": "Miyo",
-      "portrait": "src/images/student_portraits/10127.png",
+      "portrait": "src/images/student_portraits/10127.webp",
       "bullet_type": "Sonic"
     },
     "10128": {
@@ -5440,7 +5440,7 @@
       "jp_name": "フユ",
       "dev_name": "CH0318",
       "en_name": "Fuyu",
-      "portrait": "src/images/student_portraits/10128.png",
+      "portrait": "src/images/student_portraits/10128.webp",
       "bullet_type": "Sonic"
     },
     "10129": {
@@ -5511,7 +5511,7 @@
       "jp_name": "スズミ（マジカル）",
       "dev_name": "CH0325",
       "en_name": "Suzumi (Magical)",
-      "portrait": "src/images/student_portraits/10129.png",
+      "portrait": "src/images/student_portraits/10129.webp",
       "bullet_type": "Sonic"
     },
     "10130": {
@@ -5524,7 +5524,7 @@
       "jp_name": "スバル",
       "dev_name": "CH0309",
       "en_name": "Subaru",
-      "portrait": "src/images/student_portraits/10130.png",
+      "portrait": "src/images/student_portraits/10130.webp",
       "bullet_type": "Mystic"
     },
     "10131": {
@@ -5537,7 +5537,7 @@
       "jp_name": "タカネ",
       "dev_name": "CH0229",
       "en_name": "Takane",
-      "portrait": "src/images/student_portraits/10131.png",
+      "portrait": "src/images/student_portraits/10131.webp",
       "bullet_type": "Mystic"
     },
     "10132": {
@@ -5592,7 +5592,7 @@
       "jp_name": "ツクヨ（ドレス）",
       "dev_name": "CH0297",
       "en_name": "Tsukuyo (Dress)",
-      "portrait": "src/images/student_portraits/10132.png",
+      "portrait": "src/images/student_portraits/10132.webp",
       "bullet_type": "Pierce"
     },
     "10133": {
@@ -5659,7 +5659,7 @@
       "jp_name": "リオ（臨戦）",
       "dev_name": "CH0331",
       "en_name": "Rio (Armed)",
-      "portrait": "src/images/student_portraits/10133.png",
+      "portrait": "src/images/student_portraits/10133.webp",
       "bullet_type": "Explosion"
     },
     "10134": {
@@ -5749,7 +5749,7 @@
       "jp_name": "アリス（臨戦）",
       "dev_name": "CH0334",
       "en_name": "Aris (Armed)",
-      "portrait": "src/images/student_portraits/10134.png",
+      "portrait": "src/images/student_portraits/10134.webp",
       "bullet_type": "Mystic"
     },
     "10135": {
@@ -5761,7 +5761,7 @@
       "jp_name": "ケイ",
       "dev_name": "CH0335",
       "en_name": "Kei",
-      "portrait": "src/images/student_portraits/10135.png",
+      "portrait": "src/images/student_portraits/10135.webp",
       "bullet_type": "Mystic"
     },
     "10136": {
@@ -5848,7 +5848,7 @@
       "jp_name": "エイミ（臨戦）",
       "dev_name": "CH0337",
       "en_name": "Eimi (Armed)",
-      "portrait": "src/images/student_portraits/10136.png",
+      "portrait": "src/images/student_portraits/10136.webp",
       "bullet_type": "Explosion"
     },
     "10137": {
@@ -5861,7 +5861,7 @@
       "jp_name": "コノカ",
       "dev_name": "CH0264",
       "en_name": "Konoka",
-      "portrait": "src/images/student_portraits/10137.png",
+      "portrait": "src/images/student_portraits/10137.webp",
       "bullet_type": "Mystic"
     },
     "10138": {
@@ -5874,7 +5874,7 @@
       "jp_name": "レナ",
       "dev_name": "CH0305",
       "en_name": "Rena",
-      "portrait": "src/images/student_portraits/10138.png",
+      "portrait": "src/images/student_portraits/10138.webp",
       "bullet_type": "Explosion"
     },
     "10139": {
@@ -5887,7 +5887,7 @@
       "jp_name": "ニコ",
       "dev_name": "CH0172",
       "en_name": "Niko",
-      "portrait": "src/images/student_portraits/10139.png",
+      "portrait": "src/images/student_portraits/10139.webp",
       "bullet_type": "Explosion"
     },
     "10140": {
@@ -5900,7 +5900,7 @@
       "jp_name": "クルミ",
       "dev_name": "CH0173",
       "en_name": "Kurumi",
-      "portrait": "src/images/student_portraits/10140.png",
+      "portrait": "src/images/student_portraits/10140.webp",
       "bullet_type": "Explosion"
     },
     "10141": {
@@ -5955,7 +5955,7 @@
       "jp_name": "ハルカ（ドレス）",
       "dev_name": "CH0247",
       "en_name": "Haruka (Dress)",
-      "portrait": "src/images/student_portraits/10141.png",
+      "portrait": "src/images/student_portraits/10141.webp",
       "bullet_type": "Explosion"
     },
     "10142": {
@@ -6010,7 +6010,7 @@
       "jp_name": "ナグサ（水着）",
       "dev_name": "CH0303",
       "en_name": "Nagusa (Swimsuit)",
-      "portrait": "src/images/student_portraits/10142.png",
+      "portrait": "src/images/student_portraits/10142.webp",
       "bullet_type": "Explosion"
     },
     "10143": {
@@ -6105,7 +6105,7 @@
       "jp_name": "シュン（水着）",
       "dev_name": "CH0355_01",
       "en_name": "Shun (Swimsuit)",
-      "portrait": "src/images/student_portraits/10143.png",
+      "portrait": "src/images/student_portraits/10143.webp",
       "bullet_type": "Sonic"
     },
     "10144": {
@@ -6138,7 +6138,7 @@
       "jp_name": "シュン（水着）",
       "dev_name": "CH0355_02",
       "en_name": "Shunling (Swimsuit)",
-      "portrait": "src/images/student_portraits/10144.png",
+      "portrait": "src/images/student_portraits/10144.webp",
       "bullet_type": "Sonic"
     },
     "10145": {
@@ -6217,7 +6217,7 @@
       "jp_name": "キサキ（水着）",
       "dev_name": "CH0356",
       "en_name": "Kisaki (Swimsuit)",
-      "portrait": "src/images/student_portraits/10145.png",
+      "portrait": "src/images/student_portraits/10145.webp",
       "bullet_type": "Sonic"
     },
     "10146": {
@@ -6280,7 +6280,7 @@
       "jp_name": "マコト（水着）",
       "dev_name": "CH0344",
       "en_name": "Makoto (Swimsuit)",
-      "portrait": "src/images/student_portraits/10146.png",
+      "portrait": "src/images/student_portraits/10146.webp",
       "bullet_type": "Mystic"
     },
     "10147": {
@@ -6343,7 +6343,7 @@
       "jp_name": "サツキ（水着）",
       "dev_name": "CH0345",
       "en_name": "Satsuki (Swimsuit)",
-      "portrait": "src/images/student_portraits/10147.png",
+      "portrait": "src/images/student_portraits/10147.webp",
       "bullet_type": "Sonic"
     },
     "10148": {
@@ -6422,7 +6422,7 @@
       "jp_name": "イロハ（水着）",
       "dev_name": "CH0346",
       "en_name": "Iroha (Swimsuit)",
-      "portrait": "src/images/student_portraits/10148.png",
+      "portrait": "src/images/student_portraits/10148.webp",
       "bullet_type": "Explosion"
     },
     "10149": {
@@ -6435,7 +6435,7 @@
       "jp_name": "ココロ",
       "dev_name": "CH0368",
       "en_name": "Kokoro",
-      "portrait": "src/images/student_portraits/10149.png",
+      "portrait": "src/images/student_portraits/10149.webp",
       "bullet_type": "Mystic"
     },
     "10150": {
@@ -6448,7 +6448,7 @@
       "jp_name": "コトネ",
       "dev_name": "CH0369",
       "en_name": "Kotone",
-      "portrait": "src/images/student_portraits/10150.png",
+      "portrait": "src/images/student_portraits/10150.webp",
       "bullet_type": "Explosion"
     },
     "10151": {
@@ -6461,7 +6461,7 @@
       "jp_name": "アンナ",
       "dev_name": "CH0320",
       "en_name": "Anna",
-      "portrait": "src/images/student_portraits/10151.png",
+      "portrait": "src/images/student_portraits/10151.webp",
       "bullet_type": "Pierce"
     },
     "10152": {
@@ -6474,7 +6474,7 @@
       "jp_name": "ツムギ",
       "dev_name": "CH0252",
       "en_name": "Tsumugi",
-      "portrait": "src/images/student_portraits/10152.png",
+      "portrait": "src/images/student_portraits/10152.webp",
       "bullet_type": "Pierce"
     },
     "10153": {
@@ -6511,7 +6511,7 @@
       "jp_name": "ヒフミ（レーシング）",
       "dev_name": "CH0379",
       "en_name": "Hifumi (Racing)",
-      "portrait": "src/images/student_portraits/10153.png",
+      "portrait": "src/images/student_portraits/10153.webp",
       "bullet_type": "Explosion"
     },
     "10154": {
@@ -6523,7 +6523,7 @@
       "jp_name": "マナミ",
       "dev_name": "CH0339",
       "en_name": "Manami",
-      "portrait": "src/images/student_portraits/10154.png",
+      "portrait": "src/images/student_portraits/10154.webp",
       "bullet_type": "Sonic"
     },
     "10155": {
@@ -6570,7 +6570,7 @@
       "jp_name": "シミコ（マジカル）",
       "dev_name": "CH0327",
       "en_name": "Shimiko (Magical)",
-      "portrait": "src/images/student_portraits/10155.png",
+      "portrait": "src/images/student_portraits/10155.webp",
       "bullet_type": "Explosion"
     },
     "13000": {
@@ -6586,7 +6586,7 @@
       "jp_name": "アカネ",
       "dev_name": "Akane",
       "en_name": "Akane",
-      "portrait": "src/images/student_portraits/13000.png",
+      "portrait": "src/images/student_portraits/13000.webp",
       "bullet_type": "Pierce"
     },
     "13001": {
@@ -6602,7 +6602,7 @@
       "jp_name": "チセ",
       "dev_name": "Chise",
       "en_name": "Chise",
-      "portrait": "src/images/student_portraits/13001.png",
+      "portrait": "src/images/student_portraits/13001.webp",
       "bullet_type": "Mystic"
     },
     "13002": {
@@ -6619,7 +6619,7 @@
       "jp_name": "アカリ",
       "dev_name": "Akari",
       "en_name": "Akari",
-      "portrait": "src/images/student_portraits/13002.png",
+      "portrait": "src/images/student_portraits/13002.webp",
       "bullet_type": "Explosion"
     },
     "13003": {
@@ -6635,7 +6635,7 @@
       "jp_name": "ハスミ",
       "dev_name": "Hasumi",
       "en_name": "Hasumi",
-      "portrait": "src/images/student_portraits/13003.png",
+      "portrait": "src/images/student_portraits/13003.webp",
       "bullet_type": "Pierce"
     },
     "13004": {
@@ -6652,7 +6652,7 @@
       "jp_name": "ノノミ",
       "dev_name": "Nonomi",
       "en_name": "Nonomi",
-      "portrait": "src/images/student_portraits/13004.png",
+      "portrait": "src/images/student_portraits/13004.webp",
       "bullet_type": "Pierce"
     },
     "13005": {
@@ -6668,7 +6668,7 @@
       "jp_name": "カヨコ",
       "dev_name": "Kayoko",
       "en_name": "Kayoko",
-      "portrait": "src/images/student_portraits/13005.png",
+      "portrait": "src/images/student_portraits/13005.webp",
       "bullet_type": "Explosion"
     },
     "13006": {
@@ -6685,7 +6685,7 @@
       "jp_name": "ムツキ",
       "dev_name": "Mutsuki",
       "en_name": "Mutsuki",
-      "portrait": "src/images/student_portraits/13006.png",
+      "portrait": "src/images/student_portraits/13006.webp",
       "bullet_type": "Explosion"
     },
     "13007": {
@@ -6702,7 +6702,7 @@
       "jp_name": "ジュンコ",
       "dev_name": "Zunko",
       "en_name": "Junko",
-      "portrait": "src/images/student_portraits/13007.png",
+      "portrait": "src/images/student_portraits/13007.webp",
       "bullet_type": "Pierce"
     },
     "13008": {
@@ -6718,7 +6718,7 @@
       "jp_name": "セリカ",
       "dev_name": "Serika",
       "en_name": "Serika",
-      "portrait": "src/images/student_portraits/13008.png",
+      "portrait": "src/images/student_portraits/13008.webp",
       "bullet_type": "Explosion"
     },
     "13009": {
@@ -6734,7 +6734,7 @@
       "jp_name": "ツバキ",
       "dev_name": "Tsubaki",
       "en_name": "Tsubaki",
-      "portrait": "src/images/student_portraits/13009.png",
+      "portrait": "src/images/student_portraits/13009.webp",
       "bullet_type": "Pierce"
     },
     "13010": {
@@ -6753,7 +6753,7 @@
       "jp_name": "ユウカ",
       "dev_name": "Yuuka",
       "en_name": "Yuuka",
-      "portrait": "src/images/student_portraits/13010.png",
+      "portrait": "src/images/student_portraits/13010.webp",
       "bullet_type": "Explosion"
     },
     "13011": {
@@ -6770,7 +6770,7 @@
       "jp_name": "モモイ",
       "dev_name": "Momoi",
       "en_name": "Momoi",
-      "portrait": "src/images/student_portraits/13011.png",
+      "portrait": "src/images/student_portraits/13011.webp",
       "bullet_type": "Pierce"
     },
     "13012": {
@@ -6785,7 +6785,7 @@
       "jp_name": "キリノ",
       "dev_name": "Kirino",
       "en_name": "Kirino",
-      "portrait": "src/images/student_portraits/13012.png",
+      "portrait": "src/images/student_portraits/13012.webp",
       "bullet_type": "Explosion"
     },
     "13013": {
@@ -6799,7 +6799,7 @@
       "jp_name": "モミジ",
       "dev_name": "Momiji",
       "en_name": "Momiji",
-      "portrait": "src/images/student_portraits/13013.png",
+      "portrait": "src/images/student_portraits/13013.webp",
       "bullet_type": "Sonic"
     },
     "13014": {
@@ -6854,7 +6854,7 @@
       "jp_name": "レンゲ（水着）",
       "dev_name": "CH0302",
       "en_name": "Renge (Swimsuit)",
-      "portrait": "src/images/student_portraits/13014.png",
+      "portrait": "src/images/student_portraits/13014.webp",
       "bullet_type": "Sonic"
     },
     "16000": {
@@ -6870,7 +6870,7 @@
       "jp_name": "ハルカ",
       "dev_name": "Haruka",
       "en_name": "Haruka",
-      "portrait": "src/images/student_portraits/16000.png",
+      "portrait": "src/images/student_portraits/16000.webp",
       "bullet_type": "Explosion"
     },
     "16001": {
@@ -6886,7 +6886,7 @@
       "jp_name": "アスナ",
       "dev_name": "Asuna",
       "en_name": "Asuna",
-      "portrait": "src/images/student_portraits/16001.png",
+      "portrait": "src/images/student_portraits/16001.webp",
       "bullet_type": "Mystic"
     },
     "16002": {
@@ -6905,7 +6905,7 @@
       "jp_name": "コトリ",
       "dev_name": "Kotori",
       "en_name": "Kotori",
-      "portrait": "src/images/student_portraits/16002.png",
+      "portrait": "src/images/student_portraits/16002.webp",
       "bullet_type": "Pierce"
     },
     "16003": {
@@ -6921,7 +6921,7 @@
       "jp_name": "スズミ",
       "dev_name": "Suzumi",
       "en_name": "Suzumi",
-      "portrait": "src/images/student_portraits/16003.png",
+      "portrait": "src/images/student_portraits/16003.webp",
       "bullet_type": "Explosion"
     },
     "16004": {
@@ -6936,7 +6936,7 @@
       "jp_name": "フィーナ",
       "dev_name": "Pina",
       "en_name": "Pina",
-      "portrait": "src/images/student_portraits/16004.png",
+      "portrait": "src/images/student_portraits/16004.webp",
       "bullet_type": "Pierce"
     },
     "16005": {
@@ -7023,7 +7023,7 @@
       "jp_name": "ツルギ（水着）",
       "dev_name": "Tsurugi_Swimsuit",
       "en_name": "Tsurugi (Swimsuit)",
-      "portrait": "src/images/student_portraits/16005.png",
+      "portrait": "src/images/student_portraits/16005.webp",
       "bullet_type": "Mystic"
     },
     "16006": {
@@ -7103,7 +7103,7 @@
       "jp_name": "イズミ（水着）",
       "dev_name": "Izumi_swimsuit",
       "en_name": "Izumi (Swimsuit)",
-      "portrait": "src/images/student_portraits/16006.png",
+      "portrait": "src/images/student_portraits/16006.webp",
       "bullet_type": "Explosion"
     },
     "16007": {
@@ -7119,7 +7119,7 @@
       "jp_name": "トモエ",
       "dev_name": "Tomoe",
       "en_name": "Tomoe",
-      "portrait": "src/images/student_portraits/16007.png",
+      "portrait": "src/images/student_portraits/16007.webp",
       "bullet_type": "Pierce"
     },
     "16008": {
@@ -7133,7 +7133,7 @@
       "jp_name": "フブキ",
       "dev_name": "CH0141",
       "en_name": "Fubuki",
-      "portrait": "src/images/student_portraits/16008.png",
+      "portrait": "src/images/student_portraits/16008.webp",
       "bullet_type": "Pierce"
     },
     "16009": {
@@ -7148,7 +7148,7 @@
       "jp_name": "ミチル",
       "dev_name": "CH0113",
       "en_name": "Michiru",
-      "portrait": "src/images/student_portraits/16009.png",
+      "portrait": "src/images/student_portraits/16009.webp",
       "bullet_type": "Mystic"
     },
     "16010": {
@@ -7247,7 +7247,7 @@
       "jp_name": "ヒビキ（応援団）",
       "dev_name": "CH0181",
       "en_name": "Hibiki (Cheer Squad)",
-      "portrait": "src/images/student_portraits/16010.png",
+      "portrait": "src/images/student_portraits/16010.webp",
       "bullet_type": "Explosion"
     },
     "16011": {
@@ -7335,7 +7335,7 @@
       "jp_name": "ハスミ（体操服）",
       "dev_name": "CH0190",
       "en_name": "Hasumi (Track)",
-      "portrait": "src/images/student_portraits/16011.png",
+      "portrait": "src/images/student_portraits/16011.webp",
       "bullet_type": "Mystic"
     },
     "16012": {
@@ -7414,7 +7414,7 @@
       "jp_name": "ジュンコ（正月）",
       "dev_name": "CH0192",
       "en_name": "Junko (New Year)",
-      "portrait": "src/images/student_portraits/16012.png",
+      "portrait": "src/images/student_portraits/16012.webp",
       "bullet_type": "Mystic"
     },
     "16013": {
@@ -7477,7 +7477,7 @@
       "jp_name": "コハル（水着）",
       "dev_name": "CH0205",
       "en_name": "Koharu (Swimsuit)",
-      "portrait": "src/images/student_portraits/16013.png",
+      "portrait": "src/images/student_portraits/16013.webp",
       "bullet_type": "Mystic"
     },
     "16014": {
@@ -7490,7 +7490,7 @@
       "jp_name": "イブキ",
       "dev_name": "CH0077",
       "en_name": "Ibuki",
-      "portrait": "src/images/student_portraits/16014.png",
+      "portrait": "src/images/student_portraits/16014.webp",
       "bullet_type": "Mystic"
     },
     "16015": {
@@ -7558,7 +7558,7 @@
       "jp_name": "アイリ（バンド）",
       "dev_name": "CH0251",
       "en_name": "Airi (Band)",
-      "portrait": "src/images/student_portraits/16015.png",
+      "portrait": "src/images/student_portraits/16015.webp",
       "bullet_type": "Explosion"
     },
     "16016": {
@@ -7633,7 +7633,7 @@
       "jp_name": "ミネ（アイドル）",
       "dev_name": "CH0275",
       "en_name": "Mine (Pop Idol)",
-      "portrait": "src/images/student_portraits/16016.png",
+      "portrait": "src/images/student_portraits/16016.webp",
       "bullet_type": "Explosion"
     },
     "16017": {
@@ -7646,7 +7646,7 @@
       "jp_name": "アオバ",
       "dev_name": "CH0288",
       "en_name": "Aoba",
-      "portrait": "src/images/student_portraits/16017.png",
+      "portrait": "src/images/student_portraits/16017.webp",
       "bullet_type": "Sonic"
     },
     "16018": {
@@ -7659,7 +7659,7 @@
       "jp_name": "ラブ",
       "dev_name": "CH0166",
       "en_name": "Rabu",
-      "portrait": "src/images/student_portraits/16018.png",
+      "portrait": "src/images/student_portraits/16018.webp",
       "bullet_type": "Sonic"
     },
     "16019": {
@@ -7736,7 +7736,7 @@
       "jp_name": "トキ（臨戦）",
       "dev_name": "CH0333",
       "en_name": "Toki (Armed)",
-      "portrait": "src/images/student_portraits/16019.png",
+      "portrait": "src/images/student_portraits/16019.webp",
       "bullet_type": "Pierce"
     },
     "16020": {
@@ -7751,7 +7751,7 @@
       "jp_name": "オトギ",
       "dev_name": "CH0174",
       "en_name": "Otogi",
-      "portrait": "src/images/student_portraits/16020.png",
+      "portrait": "src/images/student_portraits/16020.webp",
       "bullet_type": "Explosion"
     },
     "20000": {
@@ -7768,7 +7768,7 @@
       "jp_name": "ヒビキ",
       "dev_name": "Hibiki",
       "en_name": "Hibiki",
-      "portrait": "src/images/student_portraits/20000.png",
+      "portrait": "src/images/student_portraits/20000.webp",
       "bullet_type": "Explosion"
     },
     "20001": {
@@ -7785,7 +7785,7 @@
       "jp_name": "カリン",
       "dev_name": "karin",
       "en_name": "Karin",
-      "portrait": "src/images/student_portraits/20001.png",
+      "portrait": "src/images/student_portraits/20001.webp",
       "bullet_type": "Pierce"
     },
     "20002": {
@@ -7804,7 +7804,7 @@
       "jp_name": "サヤ",
       "dev_name": "Saya",
       "en_name": "Saya",
-      "portrait": "src/images/student_portraits/20002.png",
+      "portrait": "src/images/student_portraits/20002.webp",
       "bullet_type": "Explosion"
     },
     "20003": {
@@ -7820,7 +7820,7 @@
       "jp_name": "マシロ",
       "dev_name": "Mashiro",
       "en_name": "Mashiro",
-      "portrait": "src/images/student_portraits/20003.png",
+      "portrait": "src/images/student_portraits/20003.webp",
       "bullet_type": "Explosion"
     },
     "20004": {
@@ -7891,7 +7891,7 @@
       "jp_name": "マシロ（水着）",
       "dev_name": "Mashiro_Swimsuit",
       "en_name": "Mashiro (Swimsuit)",
-      "portrait": "src/images/student_portraits/20004.png",
+      "portrait": "src/images/student_portraits/20004.webp",
       "bullet_type": "Mystic"
     },
     "20005": {
@@ -7978,7 +7978,7 @@
       "jp_name": "ヒフミ（水着）",
       "dev_name": "Hihumi_Swimsuit",
       "en_name": "Hifumi (Swimsuit)",
-      "portrait": "src/images/student_portraits/20005.png",
+      "portrait": "src/images/student_portraits/20005.webp",
       "bullet_type": "Pierce"
     },
     "20006": {
@@ -8057,7 +8057,7 @@
       "jp_name": "サヤ（私服）",
       "dev_name": "Saya_Casual",
       "en_name": "Saya (Casual)",
-      "portrait": "src/images/student_portraits/20006.png",
+      "portrait": "src/images/student_portraits/20006.webp",
       "bullet_type": "Pierce"
     },
     "20007": {
@@ -8069,7 +8069,7 @@
       "jp_name": "初音ミク",
       "dev_name": "CH9999",
       "en_name": "Hatsune Miku",
-      "portrait": "src/images/student_portraits/20007.png",
+      "portrait": "src/images/student_portraits/20007.webp",
       "bullet_type": "Explosion"
     },
     "20008": {
@@ -8083,7 +8083,7 @@
       "jp_name": "アコ",
       "dev_name": "Ako",
       "en_name": "Ako",
-      "portrait": "src/images/student_portraits/20008.png",
+      "portrait": "src/images/student_portraits/20008.webp",
       "bullet_type": "Mystic"
     },
     "20009": {
@@ -8127,7 +8127,7 @@
       "jp_name": "チェリノ（温泉）",
       "dev_name": "CH0164",
       "en_name": "Cherino (Hot Spring)",
-      "portrait": "src/images/student_portraits/20009.png",
+      "portrait": "src/images/student_portraits/20009.webp",
       "bullet_type": "Explosion"
     },
     "20010": {
@@ -8168,7 +8168,7 @@
       "jp_name": "ノドカ（温泉）",
       "dev_name": "CH0165",
       "en_name": "Nodoka (Hot Spring)",
-      "portrait": "src/images/student_portraits/20010.png",
+      "portrait": "src/images/student_portraits/20010.webp",
       "bullet_type": "Explosion"
     },
     "20011": {
@@ -8247,7 +8247,7 @@
       "jp_name": "セリカ（正月）",
       "dev_name": "Serika_Newyear",
       "en_name": "Serika (New Year)",
-      "portrait": "src/images/student_portraits/20011.png",
+      "portrait": "src/images/student_portraits/20011.webp",
       "bullet_type": "Pierce"
     },
     "20012": {
@@ -8262,7 +8262,7 @@
       "jp_name": "セナ",
       "dev_name": "CH0081",
       "en_name": "Sena",
-      "portrait": "src/images/student_portraits/20012.png",
+      "portrait": "src/images/student_portraits/20012.webp",
       "bullet_type": "Mystic"
     },
     "20013": {
@@ -8277,7 +8277,7 @@
       "jp_name": "チヒロ",
       "dev_name": "CH0160",
       "en_name": "Chihiro",
-      "portrait": "src/images/student_portraits/20013.png",
+      "portrait": "src/images/student_portraits/20013.webp",
       "bullet_type": "Pierce"
     },
     "20014": {
@@ -8293,7 +8293,7 @@
       "jp_name": "サキ",
       "dev_name": "CH0144",
       "en_name": "Saki",
-      "portrait": "src/images/student_portraits/20014.png",
+      "portrait": "src/images/student_portraits/20014.webp",
       "bullet_type": "Pierce"
     },
     "20015": {
@@ -8307,7 +8307,7 @@
       "jp_name": "カエデ",
       "dev_name": "Kaede",
       "en_name": "Kaede",
-      "portrait": "src/images/student_portraits/20015.png",
+      "portrait": "src/images/student_portraits/20015.webp",
       "bullet_type": "Explosion"
     },
     "20016": {
@@ -8323,7 +8323,7 @@
       "jp_name": "イロハ",
       "dev_name": "CH0156",
       "en_name": "Iroha",
-      "portrait": "src/images/student_portraits/20016.png",
+      "portrait": "src/images/student_portraits/20016.webp",
       "bullet_type": "Mystic"
     },
     "20017": {
@@ -8337,7 +8337,7 @@
       "jp_name": "ヒヨリ",
       "dev_name": "Hiyori",
       "en_name": "Hiyori",
-      "portrait": "src/images/student_portraits/20017.png",
+      "portrait": "src/images/student_portraits/20017.webp",
       "bullet_type": "Explosion"
     },
     "20018": {
@@ -8351,7 +8351,7 @@
       "jp_name": "モエ",
       "dev_name": "Moe",
       "en_name": "Moe",
-      "portrait": "src/images/student_portraits/20018.png",
+      "portrait": "src/images/student_portraits/20018.webp",
       "bullet_type": "Pierce"
     },
     "20019": {
@@ -8438,7 +8438,7 @@
       "jp_name": "アカネ（バニーガール）",
       "dev_name": "CH0099",
       "en_name": "Akane (Bunny)",
-      "portrait": "src/images/student_portraits/20019.png",
+      "portrait": "src/images/student_portraits/20019.webp",
       "bullet_type": "Mystic"
     },
     "20020": {
@@ -8453,7 +8453,7 @@
       "jp_name": "ヒマリ",
       "dev_name": "CH0159",
       "en_name": "Himari",
-      "portrait": "src/images/student_portraits/20020.png",
+      "portrait": "src/images/student_portraits/20020.webp",
       "bullet_type": "Pierce"
     },
     "20021": {
@@ -8532,7 +8532,7 @@
       "jp_name": "ハナエ（クリスマス）",
       "dev_name": "CH0195",
       "en_name": "Hanae (Christmas)",
-      "portrait": "src/images/student_portraits/20021.png",
+      "portrait": "src/images/student_portraits/20021.webp",
       "bullet_type": "Mystic"
     },
     "20022": {
@@ -8627,7 +8627,7 @@
       "jp_name": "フウカ（正月）",
       "dev_name": "CH0177",
       "en_name": "Fuuka (New Year)",
-      "portrait": "src/images/student_portraits/20022.png",
+      "portrait": "src/images/student_portraits/20022.webp",
       "bullet_type": "Pierce"
     },
     "20023": {
@@ -8644,7 +8644,7 @@
       "jp_name": "カンナ",
       "dev_name": "CH0170",
       "en_name": "Kanna",
-      "portrait": "src/images/student_portraits/20023.png",
+      "portrait": "src/images/student_portraits/20023.webp",
       "bullet_type": "Pierce"
     },
     "20024": {
@@ -8657,7 +8657,7 @@
       "jp_name": "ナギサ",
       "dev_name": "Nagisa",
       "en_name": "Nagisa",
-      "portrait": "src/images/student_portraits/20024.png",
+      "portrait": "src/images/student_portraits/20024.webp",
       "bullet_type": "Explosion"
     },
     "20025": {
@@ -8728,7 +8728,7 @@
       "jp_name": "ハルカ（正月）",
       "dev_name": "CH0087",
       "en_name": "Haruka (New Year)",
-      "portrait": "src/images/student_portraits/20025.png",
+      "portrait": "src/images/student_portraits/20025.webp",
       "bullet_type": "Explosion"
     },
     "20026": {
@@ -8747,7 +8747,7 @@
       "jp_name": "ミノリ",
       "dev_name": "CH0214",
       "en_name": "Minori",
-      "portrait": "src/images/student_portraits/20026.png",
+      "portrait": "src/images/student_portraits/20026.webp",
       "bullet_type": "Explosion"
     },
     "20027": {
@@ -8826,7 +8826,7 @@
       "jp_name": "シロコ（水着）",
       "dev_name": "CH0188",
       "en_name": "Shiroko (Swimsuit)",
-      "portrait": "src/images/student_portraits/20027.png",
+      "portrait": "src/images/student_portraits/20027.webp",
       "bullet_type": "Mystic"
     },
     "20028": {
@@ -8889,7 +8889,7 @@
       "jp_name": "ヒナタ（水着）",
       "dev_name": "CH0210",
       "en_name": "Hinata (Swimsuit)",
-      "portrait": "src/images/student_portraits/20028.png",
+      "portrait": "src/images/student_portraits/20028.webp",
       "bullet_type": "Explosion"
     },
     "20029": {
@@ -8952,7 +8952,7 @@
       "jp_name": "ミモリ（水着）",
       "dev_name": "CH0183",
       "en_name": "Mimori (Swimsuit)",
-      "portrait": "src/images/student_portraits/20029.png",
+      "portrait": "src/images/student_portraits/20029.webp",
       "bullet_type": "Mystic"
     },
     "20030": {
@@ -9059,7 +9059,7 @@
       "jp_name": "ハルナ（体操服）",
       "dev_name": "CH0193",
       "en_name": "Haruna (Track)",
-      "portrait": "src/images/student_portraits/20030.png",
+      "portrait": "src/images/student_portraits/20030.webp",
       "bullet_type": "Sonic"
     },
     "20031": {
@@ -9095,7 +9095,7 @@
       "jp_name": "シグレ（温泉）",
       "dev_name": "CH0123",
       "en_name": "Shigure (Hot Spring)",
-      "portrait": "src/images/student_portraits/20031.png",
+      "portrait": "src/images/student_portraits/20031.webp",
       "bullet_type": "Pierce"
     },
     "20032": {
@@ -9166,7 +9166,7 @@
       "jp_name": "エイミ（水着）",
       "dev_name": "CH0219",
       "en_name": "Eimi (Swimsuit)",
-      "portrait": "src/images/student_portraits/20032.png",
+      "portrait": "src/images/student_portraits/20032.webp",
       "bullet_type": "Mystic"
     },
     "20033": {
@@ -9180,7 +9180,7 @@
       "jp_name": "マコト",
       "dev_name": "CH0079",
       "en_name": "Makoto",
-      "portrait": "src/images/student_portraits/20033.png",
+      "portrait": "src/images/student_portraits/20033.webp",
       "bullet_type": "Pierce"
     },
     "20034": {
@@ -9267,7 +9267,7 @@
       "jp_name": "アカリ（正月）",
       "dev_name": "CH0196",
       "en_name": "Akari (New Year)",
-      "portrait": "src/images/student_portraits/20034.png",
+      "portrait": "src/images/student_portraits/20034.webp",
       "bullet_type": "Mystic"
     },
     "20035": {
@@ -9325,7 +9325,7 @@
       "jp_name": "ツバキ（ガイド）",
       "dev_name": "CH0255",
       "en_name": "Tsubaki (Guide)",
-      "portrait": "src/images/student_portraits/20035.png",
+      "portrait": "src/images/student_portraits/20035.webp",
       "bullet_type": "Pierce"
     },
     "20036": {
@@ -9396,7 +9396,7 @@
       "jp_name": "セリカ（水着）",
       "dev_name": "CH0189",
       "en_name": "Serika (Swimsuit)",
-      "portrait": "src/images/student_portraits/20036.png",
+      "portrait": "src/images/student_portraits/20036.webp",
       "bullet_type": "Mystic"
     },
     "20037": {
@@ -9467,7 +9467,7 @@
       "jp_name": "フブキ（水着）",
       "dev_name": "CH0261",
       "en_name": "Fubuki (Swimsuit)",
-      "portrait": "src/images/student_portraits/20037.png",
+      "portrait": "src/images/student_portraits/20037.webp",
       "bullet_type": "Explosion"
     },
     "20038": {
@@ -9522,7 +9522,7 @@
       "jp_name": "トモエ（チーパオ）",
       "dev_name": "CH0271",
       "en_name": "Tomoe (Qipao)",
-      "portrait": "src/images/student_portraits/20038.png",
+      "portrait": "src/images/student_portraits/20038.webp",
       "bullet_type": "Mystic"
     },
     "20039": {
@@ -9538,7 +9538,7 @@
       "jp_name": "キサキ",
       "dev_name": "CH0139",
       "en_name": "Kisaki",
-      "portrait": "src/images/student_portraits/20039.png",
+      "portrait": "src/images/student_portraits/20039.webp",
       "bullet_type": "Sonic"
     },
     "20040": {
@@ -9552,7 +9552,7 @@
       "jp_name": "サツキ",
       "dev_name": "CH0080",
       "en_name": "Satsuki",
-      "portrait": "src/images/student_portraits/20040.png",
+      "portrait": "src/images/student_portraits/20040.webp",
       "bullet_type": "Explosion"
     },
     "20041": {
@@ -9565,7 +9565,7 @@
       "jp_name": "リオ",
       "dev_name": "CH0158",
       "en_name": "Rio",
-      "portrait": "src/images/student_portraits/20041.png",
+      "portrait": "src/images/student_portraits/20041.webp",
       "bullet_type": "Mystic"
     },
     "20042": {
@@ -9626,7 +9626,7 @@
       "jp_name": "マキ（キャンプ）",
       "dev_name": "CH0235",
       "en_name": "Maki (Camp)",
-      "portrait": "src/images/student_portraits/20042.png",
+      "portrait": "src/images/student_portraits/20042.webp",
       "bullet_type": "Explosion"
     },
     "20043": {
@@ -9705,7 +9705,7 @@
       "jp_name": "イズミ（正月）",
       "dev_name": "CH0197",
       "en_name": "Izumi (New Year)",
-      "portrait": "src/images/student_portraits/20043.png",
+      "portrait": "src/images/student_portraits/20043.webp",
       "bullet_type": "Explosion"
     },
     "20044": {
@@ -9762,7 +9762,7 @@
       "jp_name": "スミレ（アルバイト）",
       "dev_name": "CH0287",
       "en_name": "Sumire (Part-Timer)",
-      "portrait": "src/images/student_portraits/20044.png",
+      "portrait": "src/images/student_portraits/20044.webp",
       "bullet_type": "Pierce"
     },
     "20045": {
@@ -9811,7 +9811,7 @@
       "jp_name": "フィーナ（ガイド）",
       "dev_name": "CH0257",
       "en_name": "Pina (Guide)",
-      "portrait": "src/images/student_portraits/20045.png",
+      "portrait": "src/images/student_portraits/20045.webp",
       "bullet_type": "Explosion"
     },
     "20046": {
@@ -9826,7 +9826,7 @@
       "jp_name": "ニヤ",
       "dev_name": "CH0109",
       "en_name": "Niya",
-      "portrait": "src/images/student_portraits/20046.png",
+      "portrait": "src/images/student_portraits/20046.webp",
       "bullet_type": "Sonic"
     },
     "20047": {
@@ -9881,7 +9881,7 @@
       "jp_name": "キキョウ（水着）",
       "dev_name": "CH0300",
       "en_name": "Kikyou (Swimsuit)",
-      "portrait": "src/images/student_portraits/20047.png",
+      "portrait": "src/images/student_portraits/20047.webp",
       "bullet_type": "Sonic"
     },
     "20048": {
@@ -9936,7 +9936,7 @@
       "jp_name": "ナギサ（水着）",
       "dev_name": "CH0293",
       "en_name": "Nagisa (Swimsuit)",
-      "portrait": "src/images/student_portraits/20048.png",
+      "portrait": "src/images/student_portraits/20048.webp",
       "bullet_type": "Sonic"
     },
     "20049": {
@@ -9991,7 +9991,7 @@
       "jp_name": "ミサキ（水着）",
       "dev_name": "CH0268",
       "en_name": "Misaki (Swimsuit)",
-      "portrait": "src/images/student_portraits/20049.png",
+      "portrait": "src/images/student_portraits/20049.webp",
       "bullet_type": "Explosion"
     },
     "20050": {
@@ -10004,7 +10004,7 @@
       "jp_name": "リツ",
       "dev_name": "CH0319",
       "en_name": "Ritsu",
-      "portrait": "src/images/student_portraits/20050.png",
+      "portrait": "src/images/student_portraits/20050.webp",
       "bullet_type": "Mystic"
     },
     "20051": {
@@ -10067,7 +10067,7 @@
       "jp_name": "レイサ（マジカル）",
       "dev_name": "CH0326",
       "en_name": "Reisa (Magical)",
-      "portrait": "src/images/student_portraits/20051.png",
+      "portrait": "src/images/student_portraits/20051.webp",
       "bullet_type": "Sonic"
     },
     "20052": {
@@ -10080,7 +10080,7 @@
       "jp_name": "ヤクモ",
       "dev_name": "CH0228",
       "en_name": "Yakumo",
-      "portrait": "src/images/student_portraits/20052.png",
+      "portrait": "src/images/student_portraits/20052.webp",
       "bullet_type": "Explosion"
     },
     "20053": {
@@ -10135,7 +10135,7 @@
       "jp_name": "ミチル（ドレス）",
       "dev_name": "CH0296",
       "en_name": "Michiru (Dress)",
-      "portrait": "src/images/student_portraits/20053.png",
+      "portrait": "src/images/student_portraits/20053.webp",
       "bullet_type": "Explosion"
     },
     "20054": {
@@ -10223,7 +10223,7 @@
       "jp_name": "ヒマリ（臨戦）",
       "dev_name": "CH0332",
       "en_name": "Himari (Armed)",
-      "portrait": "src/images/student_portraits/20054.png",
+      "portrait": "src/images/student_portraits/20054.webp",
       "bullet_type": "Pierce"
     },
     "20055": {
@@ -10290,7 +10290,7 @@
       "jp_name": "ユズ（臨戦）",
       "dev_name": "CH0336",
       "en_name": "Yuzu (Armed)",
-      "portrait": "src/images/student_portraits/20055.png",
+      "portrait": "src/images/student_portraits/20055.webp",
       "bullet_type": "Mystic"
     },
     "20056": {
@@ -10333,7 +10333,7 @@
       "jp_name": "コユキ（パジャマ）",
       "dev_name": "CH0310",
       "en_name": "Koyuki (Pajamas)",
-      "portrait": "src/images/student_portraits/20056.png",
+      "portrait": "src/images/student_portraits/20056.webp",
       "bullet_type": "Mystic"
     },
     "20057": {
@@ -10372,7 +10372,7 @@
       "jp_name": "アカネ（制服）",
       "dev_name": "CH0307",
       "en_name": "Akane (School)",
-      "portrait": "src/images/student_portraits/20057.png",
+      "portrait": "src/images/student_portraits/20057.webp",
       "bullet_type": "Explosion"
     },
     "20058": {
@@ -10385,7 +10385,7 @@
       "jp_name": "エリカ",
       "dev_name": "CH0076",
       "en_name": "Erika",
-      "portrait": "src/images/student_portraits/20058.png",
+      "portrait": "src/images/student_portraits/20058.webp",
       "bullet_type": "Sonic"
     },
     "20059": {
@@ -10446,7 +10446,7 @@
       "jp_name": "ムツキ（ドレス）",
       "dev_name": "CH0246",
       "en_name": "Mutsuki (Dress)",
-      "portrait": "src/images/student_portraits/20059.png",
+      "portrait": "src/images/student_portraits/20059.webp",
       "bullet_type": "Mystic"
     },
     "20060": {
@@ -10501,7 +10501,7 @@
       "jp_name": "イブキ（水着）",
       "dev_name": "CH0347",
       "en_name": "Ibuki (Swimsuit)",
-      "portrait": "src/images/student_portraits/20060.png",
+      "portrait": "src/images/student_portraits/20060.webp",
       "bullet_type": "Explosion"
     },
     "20061": {
@@ -10556,7 +10556,7 @@
       "jp_name": "カスミ（水着）",
       "dev_name": "CH0328",
       "en_name": "Kasumi (Swimsuit)",
-      "portrait": "src/images/student_portraits/20061.png",
+      "portrait": "src/images/student_portraits/20061.webp",
       "bullet_type": "Pierce"
     },
     "20062": {
@@ -10569,7 +10569,7 @@
       "jp_name": "エリナ",
       "dev_name": "CH0321",
       "en_name": "Erina",
-      "portrait": "src/images/student_portraits/20062.png",
+      "portrait": "src/images/student_portraits/20062.webp",
       "bullet_type": "Sonic"
     },
     "20063": {
@@ -10606,7 +10606,7 @@
       "jp_name": "アズサ（レーシング）",
       "dev_name": "CH0380",
       "en_name": "Azusa (Racing)",
-      "portrait": "src/images/student_portraits/20063.png",
+      "portrait": "src/images/student_portraits/20063.webp",
       "bullet_type": "Explosion"
     },
     "20064": {
@@ -10618,7 +10618,7 @@
       "jp_name": "ウララ",
       "dev_name": "CH0340",
       "en_name": "Urara",
-      "portrait": "src/images/student_portraits/20064.png",
+      "portrait": "src/images/student_portraits/20064.webp",
       "bullet_type": "Pierce"
     },
     "23000": {
@@ -10635,7 +10635,7 @@
       "jp_name": "アイリ",
       "dev_name": "Airi",
       "en_name": "Airi",
-      "portrait": "src/images/student_portraits/23000.png",
+      "portrait": "src/images/student_portraits/23000.webp",
       "bullet_type": "Explosion"
     },
     "23001": {
@@ -10654,7 +10654,7 @@
       "jp_name": "フウカ",
       "dev_name": "Fuuka",
       "en_name": "Fuuka",
-      "portrait": "src/images/student_portraits/23001.png",
+      "portrait": "src/images/student_portraits/23001.webp",
       "bullet_type": "Explosion"
     },
     "23002": {
@@ -10670,7 +10670,7 @@
       "jp_name": "ハナエ",
       "dev_name": "Hanae",
       "en_name": "Hanae",
-      "portrait": "src/images/student_portraits/23002.png",
+      "portrait": "src/images/student_portraits/23002.webp",
       "bullet_type": "Explosion"
     },
     "23003": {
@@ -10685,7 +10685,7 @@
       "jp_name": "ハレ",
       "dev_name": "Hare",
       "en_name": "Hare",
-      "portrait": "src/images/student_portraits/23003.png",
+      "portrait": "src/images/student_portraits/23003.webp",
       "bullet_type": "Explosion"
     },
     "23004": {
@@ -10702,7 +10702,7 @@
       "jp_name": "ウタハ",
       "dev_name": "Utaha",
       "en_name": "Utaha",
-      "portrait": "src/images/student_portraits/23004.png",
+      "portrait": "src/images/student_portraits/23004.webp",
       "bullet_type": "Pierce"
     },
     "23005": {
@@ -10717,7 +10717,7 @@
       "jp_name": "アヤネ",
       "dev_name": "Ayane",
       "en_name": "Ayane",
-      "portrait": "src/images/student_portraits/23005.png",
+      "portrait": "src/images/student_portraits/23005.webp",
       "bullet_type": "Pierce"
     },
     "23006": {
@@ -10732,7 +10732,7 @@
       "jp_name": "シズコ",
       "dev_name": "Shizuko",
       "en_name": "Shizuko",
-      "portrait": "src/images/student_portraits/23006.png",
+      "portrait": "src/images/student_portraits/23006.webp",
       "bullet_type": "Mystic"
     },
     "23007": {
@@ -10746,7 +10746,7 @@
       "jp_name": "ハナコ",
       "dev_name": "Hanako",
       "en_name": "Hanako",
-      "portrait": "src/images/student_portraits/23007.png",
+      "portrait": "src/images/student_portraits/23007.webp",
       "bullet_type": "Pierce"
     },
     "23008": {
@@ -10761,7 +10761,7 @@
       "jp_name": "マリー",
       "dev_name": "Mari",
       "en_name": "Mari",
-      "portrait": "src/images/student_portraits/23008.png",
+      "portrait": "src/images/student_portraits/23008.webp",
       "bullet_type": "Mystic"
     },
     "26000": {
@@ -10776,7 +10776,7 @@
       "jp_name": "チナツ",
       "dev_name": "Chinatsu",
       "en_name": "Chinatsu",
-      "portrait": "src/images/student_portraits/26000.png",
+      "portrait": "src/images/student_portraits/26000.webp",
       "bullet_type": "Pierce"
     },
     "26001": {
@@ -10790,7 +10790,7 @@
       "jp_name": "コタマ",
       "dev_name": "Kotama",
       "en_name": "Kotama",
-      "portrait": "src/images/student_portraits/26001.png",
+      "portrait": "src/images/student_portraits/26001.webp",
       "bullet_type": "Explosion"
     },
     "26002": {
@@ -10807,7 +10807,7 @@
       "jp_name": "ジュリ",
       "dev_name": "Juri",
       "en_name": "Juri",
-      "portrait": "src/images/student_portraits/26002.png",
+      "portrait": "src/images/student_portraits/26002.webp",
       "bullet_type": "Explosion"
     },
     "26003": {
@@ -10825,7 +10825,7 @@
       "jp_name": "セリナ",
       "dev_name": "Serina",
       "en_name": "Serina",
-      "portrait": "src/images/student_portraits/26003.png",
+      "portrait": "src/images/student_portraits/26003.webp",
       "bullet_type": "Mystic"
     },
     "26004": {
@@ -10840,7 +10840,7 @@
       "jp_name": "シミコ",
       "dev_name": "Shimiko",
       "en_name": "Shimiko",
-      "portrait": "src/images/student_portraits/26004.png",
+      "portrait": "src/images/student_portraits/26004.webp",
       "bullet_type": "Explosion"
     },
     "26005": {
@@ -10857,7 +10857,7 @@
       "jp_name": "ヨシミ",
       "dev_name": "Yoshimi",
       "en_name": "Yoshimi",
-      "portrait": "src/images/student_portraits/26005.png",
+      "portrait": "src/images/student_portraits/26005.webp",
       "bullet_type": "Pierce"
     },
     "26006": {
@@ -10873,7 +10873,7 @@
       "jp_name": "ノドカ",
       "dev_name": "Nodoka",
       "en_name": "Nodoka",
-      "portrait": "src/images/student_portraits/26006.png",
+      "portrait": "src/images/student_portraits/26006.webp",
       "bullet_type": "Explosion"
     },
     "26007": {
@@ -10945,7 +10945,7 @@
       "jp_name": "アヤネ（水着）",
       "dev_name": "CH0176",
       "en_name": "Ayane (Swimsuit)",
-      "portrait": "src/images/student_portraits/26007.png",
+      "portrait": "src/images/student_portraits/26007.webp",
       "bullet_type": "Pierce"
     },
     "26008": {
@@ -11008,7 +11008,7 @@
       "jp_name": "シズコ（水着）",
       "dev_name": "CH0180",
       "en_name": "Shizuko (Swimsuit)",
-      "portrait": "src/images/student_portraits/26008.png",
+      "portrait": "src/images/student_portraits/26008.webp",
       "bullet_type": "Mystic"
     },
     "26009": {
@@ -11057,7 +11057,7 @@
       "jp_name": "ユズ（メイド）",
       "dev_name": "CH0203",
       "en_name": "Yuzu (Maid)",
-      "portrait": "src/images/student_portraits/26009.png",
+      "portrait": "src/images/student_portraits/26009.webp",
       "bullet_type": "Explosion"
     },
     "26010": {
@@ -11136,7 +11136,7 @@
       "jp_name": "ミユ（水着）",
       "dev_name": "CH0218",
       "en_name": "Miyu (Swimsuit)",
-      "portrait": "src/images/student_portraits/26010.png",
+      "portrait": "src/images/student_portraits/26010.webp",
       "bullet_type": "Explosion"
     },
     "26011": {
@@ -11148,7 +11148,7 @@
       "jp_name": "佐天涙子",
       "dev_name": "CH9996",
       "en_name": "Saten Ruiko",
-      "portrait": "src/images/student_portraits/26011.png",
+      "portrait": "src/images/student_portraits/26011.webp",
       "bullet_type": "Pierce"
     },
     "26012": {
@@ -11211,7 +11211,7 @@
       "jp_name": "キリノ（水着）",
       "dev_name": "CH0262",
       "en_name": "Kirino (Swimsuit)",
-      "portrait": "src/images/student_portraits/26012.png",
+      "portrait": "src/images/student_portraits/26012.webp",
       "bullet_type": "Mystic"
     },
     "26013": {
@@ -11290,7 +11290,7 @@
       "jp_name": "アツコ（水着）",
       "dev_name": "CH0267",
       "en_name": "Atsuko (Swimsuit)",
-      "portrait": "src/images/student_portraits/26013.png",
+      "portrait": "src/images/student_portraits/26013.webp",
       "bullet_type": "Sonic"
     },
     "26014": {
@@ -11335,7 +11335,7 @@
       "jp_name": "カリン（制服）",
       "dev_name": "CH0282",
       "en_name": "Karin (School)",
-      "portrait": "src/images/student_portraits/26014.png",
+      "portrait": "src/images/student_portraits/26014.webp",
       "bullet_type": "Explosion"
     },
     "26015": {
@@ -11390,7 +11390,7 @@
       "jp_name": "イチカ（水着）",
       "dev_name": "CH0292",
       "en_name": "Ichika (Swimsuit)",
-      "portrait": "src/images/student_portraits/26015.png",
+      "portrait": "src/images/student_portraits/26015.webp",
       "bullet_type": "Sonic"
     },
     "26016": {
@@ -11461,7 +11461,7 @@
       "jp_name": "チアキ（水着）",
       "dev_name": "CH0348",
       "en_name": "Chiaki (Swimsuit)",
-      "portrait": "src/images/student_portraits/26016.png",
+      "portrait": "src/images/student_portraits/26016.webp",
       "bullet_type": "Pierce"
     },
     "26017": {
@@ -11473,7 +11473,7 @@
       "jp_name": "ラナ",
       "dev_name": "CH0322",
       "en_name": "Rana",
-      "portrait": "src/images/student_portraits/26017.png",
+      "portrait": "src/images/student_portraits/26017.webp",
       "bullet_type": "Explosion"
     }
   }
