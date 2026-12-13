@@ -398,6 +398,8 @@ DEFAULT_CONFIG = """
     "push_serverchan":"",
     "push_feishu": "",
     "push_wecom": "",
+    "push_gotify_url": "",
+    "push_gotify_token": "",
     "push_telegram_bot_token": "",
     "push_telegram_chat_id": "",
     "push_telegram_proxy": "",
