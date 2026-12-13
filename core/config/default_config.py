@@ -323,6 +323,18 @@ EVENT_DEFAULT_CONFIG = """
     "disabled_time_range": [],
     "pre_task": [],
     "post_task": []
+  },
+  {
+    "enabled": false,
+    "priority": 20,
+    "interval": 86400,
+    "daily_reset": [],
+    "next_tick": 0,
+    "event_name": "活动回顾剧情",
+    "func_name": "event_recap_story",
+    "disabled_time_range": [],
+    "pre_task": [],
+    "post_task": []
   }
 ]
 """
