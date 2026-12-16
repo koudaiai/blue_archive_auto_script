@@ -463,25 +463,16 @@ def employ_units(self, choose_team_method: str, task_data: dict, team_config: di
 
             preset_y = 0
 
-            # choose from side
-            if column == 0:
-                loy = [195, 275, 354, 423]
-                y = loy[row - 1]
-                img_reactions = {
-                    "normal_task_task-wait-to-begin-feature": (info[0], info[1]),  # info:[x,y] the entry of employ
-                    "normal_task_formation-menu": (74, y)
+            # A preset row selects a saved lineup. Deploy presets in map order.
+            slot = row if column == 0 else employed + 1
+            img_reactions = {
+                "normal_task_task-wait-to-begin-feature": (info[0], info[1]),
+                "normal_task_formation-menu": (74, (195, 275, 354, 423)[slot - 1]),
+            }
+            picture.co_detect(self, rgb_ends=f"formation_edit{slot}", img_reactions=img_reactions,
+                              skip_first_screenshot=True)
 
-                }
-                rgb_ends = "formation_edit" + str(row)
-                picture.co_detect(self, rgb_ends, None, None, img_reactions, True)
-            else:
-                # open formation menu -> preset menu -> choose column
-                img_reactions = {
-                    "normal_task_task-wait-to-begin-feature": (info[0], info[1]),  # info:[x,y]
-                }
-                img_ends = "normal_task_formation-menu"
-                picture.co_detect(self, img_reactions=img_reactions, img_ends=img_ends, skip_first_screenshot=True)
-
+            if column != 0:
                 img_reactions = {
                     "normal_task_formation-menu": (1204, 486),
                     "normal_task_formation-preset": (178 + (column - 1) * 156, 153)
