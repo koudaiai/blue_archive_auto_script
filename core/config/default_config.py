@@ -3607,7 +3607,7 @@ STATIC_DEFAULT_CONFIG = '''
         ]
     },
     "current_game_activity": {
-        "CN": "ForWhomTheArtIsForTheFateofDecorativePaintingandAesthetics",
+        "CN": "MagicalGirlHeavyCaliberErasAmbitionsAndTheQualificationsOfJustice",
         "Global": "DiveIntoOcean",
         "JP": "MagicalGirlHeavyCaliberErasAmbitionsAndTheQualificationsOfJustice"
     },
