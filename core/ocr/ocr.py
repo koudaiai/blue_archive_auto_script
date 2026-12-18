@@ -4,6 +4,23 @@ import os.path
 
 from core.exception import OcrInternalError
 from core.ocr.baas_ocr_client import Client
+from core.utils import Logger, is_android_runtime
+
+
+def _log_section(logger, title):
+    section = getattr(logger, "section", None)
+    if section is not None:
+        section(title)
+    else:
+        Logger.section(logger, title)
+
+
+def _log_kv(logger, key, value):
+    kv = getattr(logger, "kv", None)
+    if kv is not None:
+        kv(key, value)
+    else:
+        Logger.kv(logger, key, value)
 
 
 class Baas_ocr:
@@ -13,14 +30,20 @@ class Baas_ocr:
         self.client = None
         self._init_client(ocr_needed)
 
-    def recognize_int(self, baas, region, log_info="", filter_score=0.2) -> int:
+    def close(self):
+        """Stop the OCR server child process; safe to call repeatedly."""
+        if self.client is not None:
+            self.client.stop_server()
+
+    def recognize_int(self, baas, region, log_info="", filter_score=0.2, preprocess_img=None) -> int:
         res = self.get_region_res(
             baas=baas,
             region=region,
             language="en-us",
             log_info=log_info,
             candidates="0123456789",
-            filter_score=filter_score
+            filter_score=filter_score,
+            preprocess_img=preprocess_img
         )
         result = 0
         for i in range(0, len(res)):
@@ -54,8 +77,10 @@ class Baas_ocr:
                 temp += res[i]
         return temp
 
-    def get_region_res(self, baas, region, language='zh-cn', log_info="", candidates="", filter_score=0.2):
+    def get_region_res(self, baas, region, language='zh-cn', log_info="", candidates="", filter_score=0.2, preprocess_img=None):
         img = self.get_area_img(baas.latest_img_array, region, baas.ratio)
+        if preprocess_img is not None:
+            img = preprocess_img(img)
         res = self.ocr_for_single_line(
             language=language,
             log_info=log_info,
@@ -71,8 +96,7 @@ class Baas_ocr:
 
     def get_region_raw_res(self, img, region, language='CN', ratio=1.0, candidates=""):
         img = self.get_area_img(img, region, ratio)
-        res = self.ocr(language, img, candidates, 1)
-        return res
+        return self.ocr(language, img, candidates, 1)
 
     @staticmethod
     def is_chinese_char(char):
@@ -92,14 +116,44 @@ class Baas_ocr:
             except OSError:
                 return False
 
+    def _log_residual_server(self):
+        residual = self.client.server_process if self.client is not None else None
+        if residual is None:
+            return
+        pid = getattr(residual, "pid", None)
+        target = f"process {pid}" if pid is not None else repr(residual)
+        self.logger.warning(f"OCR server {target} could not be released.")
+
     def _init_client(self, ocr_needed):
         ocr_needed = self.unique_language(ocr_needed)
-        self.client = Client.BaasOcrClient()
+        if is_android_runtime():
+            from core.ocr.baas_ocr_client import android_client as ocr_client_module
+        else:
+            ocr_client_module = Client
+        self.client = ocr_client_module.BaasOcrClient()
         self._detect_usable_port()
-        self.client.start_server()
-        self.enable_thread_pool(4)
-        self.init_model(ocr_needed)
-        self.test_models(ocr_needed)
+        try:
+            self.client.start_server()
+        except Exception:
+            self._log_residual_server()
+            raise
+        try:
+            self.enable_thread_pool(4)
+            self.init_model(ocr_needed)
+            self.test_models(ocr_needed)
+        except Exception:
+            # Initialization failed after the server started: release the
+            # child process so a failed OCR start cannot leave an orphaned
+            # BAAS_ocr_server holding the executable and the OCR port. The
+            # original exception always propagates unchanged.
+            try:
+                self.client.stop_server()
+            except Exception as cleanup_exc:
+                self.logger.warning(
+                    f"OCR server cleanup failed after initialization error: {cleanup_exc}"
+                )
+            self._log_residual_server()
+            raise
 
     def _detect_usable_port(self):
         port = self.client.config.port
@@ -127,7 +181,7 @@ class Baas_ocr:
         self.client.config.init_url()
 
     def enable_thread_pool(self, count=4):
-        self.logger.info("Ocr Enable Thread Pool.")
+        _log_kv(self.logger, "OCR Thread Pool", count)
         response = self.client.enable_thread_pool(count=count)
         if response.status_code == 200:
             pass
@@ -136,51 +190,43 @@ class Baas_ocr:
             raise OcrInternalError("Enable Thread Pool Error: " + response.text)
 
     def create_shared_memory(self, baas, size):
-        baas.logger.info("Ocr Create Shared Memory [ " + baas.shared_memory_name + " ]")
+        _log_kv(baas.logger, "OCR Shared Memory", baas.shared_memory_name)
         self.client.create_shared_memory(baas.shared_memory_name, size)
 
     def release_shared_memory(self, name):
-        self.logger.info("Ocr Release Shared Memory [ " + name + " ]")
+        _log_kv(self.logger, "OCR Release SHM", name)
         self.client.release_shared_memory(name)
 
     def init_baas_model(self, baas, gpu_id=-1, num_thread=4, EnableCpuMemoryArena=False):
-        logger = baas.logger
-        logger.info("Ocr Init Model.")
-        logger.info("Language  : " + str(baas.ocr_language))
-        logger.info("GPU ID    : " + str(gpu_id))
-        logger.info("Num Thread: " + str(num_thread))
-        logger.info("EnableCpuMemoryArena: " + str(EnableCpuMemoryArena))
-        response = self.client.init_model([baas.ocr_language], gpu_id, num_thread, EnableCpuMemoryArena)
-        if response.status_code == 200:
-            ret_json = json.loads(response.text)
-            logger.info("Time Cost : " + str(ret_json["time"]) + "ms")
-        else:
-            self.logger.error("Init Model Error: " + response.text)
-            raise OcrInternalError("Init Model Error: " + response.text)
+        self.init_model(
+            [baas.ocr_language],
+            gpu_id=gpu_id,
+            num_thread=num_thread,
+            EnableCpuMemoryArena=EnableCpuMemoryArena,
+            _logger=baas.logger,
+        )
 
-    def init_model(self, language: list[str], gpu_id=-1, num_thread=4, EnableCpuMemoryArena=False):
-        self.logger.info("Ocr Init Model.")
-        self.logger.info("Language  : " + str(language))
-        self.logger.info("GPU ID    : " + str(gpu_id))
-        self.logger.info("Num Thread: " + str(num_thread))
-        self.logger.info("EnableCpuMemoryArena: " + str(EnableCpuMemoryArena))
+    def init_model(self, language: list[str], gpu_id=-1, num_thread=4, EnableCpuMemoryArena=False, _logger=None):
+        logger = self.logger if _logger is None else _logger
+        _log_section(logger, "Init OCR Model")
+        _log_kv(logger, "OCR Model", ", ".join(language) if isinstance(language, list) else language)
+        _log_kv(logger, "OCR GPU ID", gpu_id)
+        _log_kv(logger, "OCR Threads", num_thread)
+        _log_kv(logger, "OCR CPU Memory Arena", EnableCpuMemoryArena)
         response = self.client.init_model(language, gpu_id, num_thread, EnableCpuMemoryArena)
         if response.status_code == 200:
             ret_json = json.loads(response.text)
-            self.logger.info("Time Cost : " + str(ret_json["time"]) + "ms")
+            _log_kv(logger, "OCR Load Time", f"{ret_json['time']}ms")
         else:
-            self.logger.error("Init Model Error: " + response.text)
+            logger.error("Init Model Error: " + response.text)
             raise OcrInternalError("Init Model Error: " + response.text)
 
     def test_models(self, language: list[str], _logger=None):
-        if _logger is None:
-            logger = self.logger
-        else:
-            logger = _logger
-        logger.info("Test Ocr.")
+        logger = self.logger if _logger is None else _logger
+        _log_section(logger, "Test OCR")
         for lang in language:
             path = os.path.join(
-                Client.BaasOcrClient.server_folder_path,
+                self.client.server_folder_path,
                 "resource",
                 "ocr_models",
                 "test_images",
@@ -247,7 +293,7 @@ class Baas_ocr:
             shared_memory_name
         )
         if response.status_code == 200:
-            return response.text
+            return json.loads(response.text)
         else:
             logger.error("Ocr Error: " + response.text)
             raise OcrInternalError("Ocr Error: " + response.text)

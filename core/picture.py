@@ -140,8 +140,8 @@ def co_detect(
                         # avoid duplicated clicks
 
                         break
-                    self.logger.info(f"RGB feature: {rgb_feature} -> Click @ ({click[0]},{click[1]})")
                     if click[0] >= 0 and click[1] >= 0:
+                        self.logger.info(f"RGB feature: {rgb_feature} -> Click @ ({click[0]},{click[1]})")
                         self.last_click_time = self.recognition_time()
                         self.click(click[0], click[1])
                         self.last_click_position = (click[0], click[1])
@@ -158,8 +158,8 @@ def co_detect(
                         and self.last_click_position[0] == click[0] and self.last_click_position[1] == click[1]
                         and self.last_click_name == img_feature):
                         break
-                    self.logger.info(f"Image feature: {img_feature} -> Click @ ({click[0]},{click[1]})")
                     if click[0] >= 0 and click[1] >= 0:
+                        self.logger.info(f"Image feature: {img_feature} -> Click @ ({click[0]},{click[1]})")
                         self.last_click_time = self.recognition_time()
                         self.click(click[0], click[1])
                         self.last_click_position = (click[0], click[1])
@@ -227,7 +227,7 @@ def deal_with_pop_ups(self, pop_ups_rgb_reactions: dict = None, pop_ups_img_reac
             'main_page_login-network-error-message': (640, 438),
         },
         'JP': {
-
+            'main_page_net-work-unstable': (767, 501),
         },
         'Global': {
             'main_page_login-store': (883, 162),
@@ -240,16 +240,22 @@ def deal_with_pop_ups(self, pop_ups_rgb_reactions: dict = None, pop_ups_img_reac
     if pop_ups_img_reactions is not None:
         common_task_img_reactions.update(pop_ups_img_reactions)
     for rgb_feature, click in common_task_img_reactions.items():
-        matched = image.compare_image(self, rgb_feature)
+        matched = match_img_feature(self, rgb_feature)
         if not matched and rgb_feature == "main_page_login-network-error-message":
             # The CN login dialog text can shift slightly between game versions.
             matched = image.search_in_area(
                 self, rgb_feature, area=(493, 307, 770, 361)) is not False
         if matched:
-            self.logger.info("find " + rgb_feature)
             if rgb_feature == "activity_choose-buff":
+                self.logger.info("find " + rgb_feature)
                 choose_buff(self)
             if click[0] >= 0 and click[1] >= 0:
+                last_pos = getattr(self, "last_click_position", (0, 0))
+                if (self.recognition_time() - getattr(self, "last_click_time", 0) <= 2
+                    and last_pos[0] == click[0] and last_pos[1] == click[1]
+                    and getattr(self, "last_click_name", "") == rgb_feature):
+                    return True, rgb_feature
+                self.logger.info("find " + rgb_feature)
                 self.click(click[0], click[1])
                 self.last_click_time = self.recognition_time()
                 self.last_click_position = (click[0], click[1])
@@ -268,6 +274,16 @@ def choose_buff(self):
     co_detect(self, None, None, img_ends, img_possibles, True)
 
 
+# Templates whose on-screen size and offset scale with Android WebView DPI.
+MULTISCALE_IMG_FEATURES = {
+    ('Global', 'main_page_news'): {
+        'area': (0, 50, 160, 200),
+        'scales': (1.0, 1.30, 1.14, 0.88, 1.48, 1.70),
+        'min_threshold': 0.85,
+    },
+}
+
+
 def match_img_feature(
     self: Baas_thread,
     img_feature: typing.Union[tuple, str],
@@ -283,6 +299,16 @@ def match_img_feature(
             rgb_diff = img_feature[2]
     else:
         image_name = img_feature
+    spec = MULTISCALE_IMG_FEATURES.get((getattr(self, "server", None), image_name))
+    if spec is not None and getattr(self, "is_android_device", True):
+        return bool(image.search_in_area_multiscale(
+            self,
+            image_name,
+            area=spec['area'],
+            scales=spec['scales'],
+            threshold=max(threshold, spec.get('min_threshold', threshold)),
+            rgb_diff=rgb_diff
+        ))
     return image.compare_image(self, image_name, threshold, rgb_diff)
 
 
@@ -300,19 +326,30 @@ GAME_ONE_TIME_POP_UPS = {
         'main_page_news2': (1142, 104),
         'main_page_item-expire': (925, 119),
         'main_page_renewal-month-card': (927, 109),
-        'draw-card-point-exchange-to-stone-piece-notice': (933, 155)
+        'main_page_draw-card-point-exchange-to-stone-piece-notice': (933, 155)
     },
     'JP': {
         'main_page_news': (1142, 104),
-        'draw-card-point-exchange-to-stone-piece-notice': (933, 155)
+        'main_page_account-transfer-notice': (1006, 138),
+        'main_page_fieldwork-notice': (1117, 190),
+        'main_page_draw-card-point-exchange-to-stone-piece-notice': (933, 155)
     },
     'Global': {
-        'main_page_news': (1239, 50),
+        'main_page_news': (1222, 42),
+        'main_page_notice2': (936, 96),
+        'main_page_welcome-reward': (640, 548),
         'main_page_item-expired-notice': (922, 159),
         'main_page_item-expiring-notice': (931, 132),
         'main_page_Failed-to-convert-errorResponse': (641, 511),
         'main_page_Failed-to-receive-Platform-Steam-GetEntitlementsAsJsonArray': (641, 511),
         'main_page_Failed-to-request-prices': (641, 511),
-        'draw-card-point-exchange-to-stone-piece-notice': (933, 155)
+        'main_page_draw-card-point-exchange-to-stone-piece-notice': (933, 155)
     }
+}
+
+# Lobby button that opens the Campaign / Business area (main_page -> main_page_bus).
+MAIN_PAGE_BUS_BUTTON = {
+    'CN': (1195, 576),
+    'JP': (1200, 640),
+    'Global': (1200, 640),
 }

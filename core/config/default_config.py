@@ -229,6 +229,18 @@ EVENT_DEFAULT_CONFIG = """
     "post_task": []
   },
   {
+    "enabled": false,
+    "priority": 13,
+    "interval": 0,
+    "daily_reset": [[20, 0, 0]],
+    "next_tick": 0,
+    "event_name": "无限制决战",
+    "func_name": "final_restriction_rls",
+    "disabled_time_range": [],
+    "pre_task": [],
+    "post_task": []
+  },
+  {
     "enabled": true,
     "priority": 14,
     "interval": 0,
@@ -311,6 +323,18 @@ EVENT_DEFAULT_CONFIG = """
     "disabled_time_range": [],
     "pre_task": [],
     "post_task": []
+  },
+  {
+    "enabled": false,
+    "priority": 20,
+    "interval": 86400,
+    "daily_reset": [],
+    "next_tick": 0,
+    "event_name": "活动回顾剧情",
+    "func_name": "event_recap_story",
+    "disabled_time_range": [],
+    "pre_task": [],
+    "post_task": []
   }
 ]
 """
@@ -386,6 +410,8 @@ DEFAULT_CONFIG = """
     "push_serverchan":"",
     "push_feishu": "",
     "push_wecom": "",
+    "push_gotify_url": "",
+    "push_gotify_token": "",
     "push_telegram_bot_token": "",
     "push_telegram_chat_id": "",
     "push_telegram_proxy": "",
@@ -457,6 +483,9 @@ DEFAULT_CONFIG = """
     "activity_sweep_times": "1,1,1",
     "activity_sweep_use_generic_entry": false,
     "TacticalChallengeShopRefreshTime": "0",
+    "final_restriction_rls_employ_formation_method": "default",
+    "final_restriction_rls_employ_formation_copy_clear_unit_max_unavailable_student_count": 0,
+    "final_restriction_rls_employ_formation_copy_clear_unit_max_refresh_count": 10,
     "TacticalChallengeShopList": [
         0,
         0,
@@ -493,6 +522,9 @@ DEFAULT_CONFIG = """
         0
     ],
     "clear_friend_white_list": [],
+    "clear_friend_level_limit": -1,
+    "clear_friend_last_login_time_days": -1,
+    "clear_friend_last_total_assault_rank_limit": -1,
     "drill_difficulty_list": [1,1,1],
     "drill_fight_formation_list": [1,2,3],
     "drill_enable_sweep": true,
@@ -526,6 +558,13 @@ DEFAULT_CONFIG = """
         "weekly_point": -1,
         "max_weekly_point": -1,
         "time": 0
+    },
+    "final_restriction_rls": {
+        "open": "",
+        "next_open_time": -1,
+        "start_time": -1,
+        "end_time": -1,
+        "passed_stage": -1
     },
     "assetsVisibility": true,
     "hotkey_run": "Ctrl+Shift+R"
@@ -622,12 +661,12 @@ STATIC_DEFAULT_CONFIG = '''
     },
     "main_story_final_episode_num": 6,
     "main_story_available_episodes": {
-        "CN": [1, 2, 3, 4, 5, 6, 7, 8],
+        "CN": [1, 2, 3, 4, 5, 6, 7, 8, 9],
         "Global": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
         "JP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     },
     "max_region": {
-        "CN": 28,
+        "CN": 29,
         "Global": 28,
         "JP": 30
     },
@@ -765,7 +804,10 @@ STATIC_DEFAULT_CONFIG = '''
              "黄金",
              "白银",
              "金属",
-             "隐然"
+             "隐然",
+             "购物中心主题",
+             "海兰德列车",
+             "狂猎校园主题"
         ],
         "phase2": [
             "花",
@@ -822,7 +864,10 @@ STATIC_DEFAULT_CONFIG = '''
             "白金",
             "铜",
             "武器部件",
-            "玲珑"
+            "玲珑",
+            "购物中心主题",
+            "海兰德列车",
+            "狂猎校园主题"
         ],
         "phase3": [
             "钻石",
@@ -3562,9 +3607,9 @@ STATIC_DEFAULT_CONFIG = '''
         ]
     },
     "current_game_activity": {
-        "CN": "ShesideOutside",
-        "Global": "ChairMakotosLuxSummerGetaway",
-        "JP": "ForWhomTheArtIsForTheFateofDecorativePaintingandAesthetics"
+        "CN": "MagicalGirlHeavyCaliberErasAmbitionsAndTheQualificationsOfJustice",
+        "Global": "DiveIntoOcean",
+        "JP": "MagicalGirlHeavyCaliberErasAmbitionsAndTheQualificationsOfJustice"
     },
     "dailyGameActivity": {
         "CN": null,

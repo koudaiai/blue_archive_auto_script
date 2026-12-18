@@ -48,20 +48,25 @@ def to_region(self, region: int, is_normal: bool) -> bool:
 
 
 def to_mission_info(self, mission_button_y=0) -> bool:
-    if color.rgb_in_range(self, 1150, mission_button_y, 40, 50, 70, 80, 85, 95):
+    if mission_button_y > 0 and color.rgb_in_range(self, 1150, mission_button_y, 40, 50, 70, 80, 85, 95):
         # mission locked or not available
         return False
 
-    rgb_possibles = {"event_hard": (1114, mission_button_y), "event_normal": (1114, mission_button_y)}
+    rgb_possibles = (
+        {"event_hard": (1114, mission_button_y), "event_normal": (1114, mission_button_y)}
+        if mission_button_y > 0
+        else None
+    )
     img_ends = [
         "normal_task_task-info",
         "activity_task-info",
         "normal_task_SUB"
     ]
     img_possibles = {
-        'normal_task_select-area': (1114, mission_button_y),
         'normal_task_challenge-menu': (640, 490)
     }
+    if mission_button_y > 0:
+        img_possibles['normal_task_select-area'] = (1114, mission_button_y)
     picture.co_detect(self, None, rgb_possibles, img_ends, img_possibles, True)
     return True
 
@@ -70,7 +75,7 @@ def to_hard_event(self, skip_first_screenshot=False):
     rgb_ends = ['event_hard']
     rgb_reactions = {
         "event_normal": (1064, 165),
-        "main_page": (1198, 580),
+        "main_page": picture.MAIN_PAGE_BUS_BUTTON[self.server],
         "level_up": (640, 200),
     }
     img_reactions = {
@@ -98,7 +103,7 @@ def to_normal_event(self: Baas_thread, skip_first_screenshot=False):
     rgb_ends = ['event_normal']
     rgb_reactions = {
         "event_hard": (805, 165),
-        "main_page": (1198, 580),
+        "main_page": picture.MAIN_PAGE_BUS_BUTTON[self.server],
         "level_up": (640, 200),
     }
     img_reactions = {
@@ -142,7 +147,7 @@ def get_challenge_state(self, challenge_count=1) -> list[int]:
     img_ends = 'normal_task_challenge-menu'
     img_possibles = {
         "normal_task_challenge-button": (536, 302),
-        "activity_quest-challenge-button": (319, 270)
+        "activity_quest-challenge-button": (375, 270)
     }
     picture.co_detect(self, None, None, img_ends, img_possibles, True)
 
@@ -458,25 +463,16 @@ def employ_units(self, choose_team_method: str, task_data: dict, team_config: di
 
             preset_y = 0
 
-            # choose from side
-            if column == 0:
-                loy = [195, 275, 354, 423]
-                y = loy[row - 1]
-                img_reactions = {
-                    "normal_task_task-wait-to-begin-feature": (info[0], info[1]),  # info:[x,y] the entry of employ
-                    "normal_task_formation-menu": (74, y)
+            # A preset row selects a saved lineup. Deploy presets in map order.
+            slot = row if column == 0 else employed + 1
+            img_reactions = {
+                "normal_task_task-wait-to-begin-feature": (info[0], info[1]),
+                "normal_task_formation-menu": (74, (195, 275, 354, 423)[slot - 1]),
+            }
+            picture.co_detect(self, rgb_ends=f"formation_edit{slot}", img_reactions=img_reactions,
+                              skip_first_screenshot=True)
 
-                }
-                rgb_ends = "formation_edit" + str(row)
-                picture.co_detect(self, rgb_ends, None, None, img_reactions, True)
-            else:
-                # open formation menu -> preset menu -> choose column
-                img_reactions = {
-                    "normal_task_task-wait-to-begin-feature": (info[0], info[1]),  # info:[x,y]
-                }
-                img_ends = "normal_task_formation-menu"
-                picture.co_detect(self, img_reactions=img_reactions, img_ends=img_ends, skip_first_screenshot=True)
-
+            if column != 0:
                 img_reactions = {
                     "normal_task_formation-menu": (1204, 486),
                     "normal_task_formation-preset": (178 + (column - 1) * 156, 153)

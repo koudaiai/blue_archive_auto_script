@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import sys
 from core.config.generated_user_config import Config
 from core.config.generated_static_config import StaticConfig
 from dataclasses import asdict, fields
@@ -108,15 +109,16 @@ class ConfigSet:
             return 'JP'
 
     def _get_translator(self):
-        if self._translator is None:
-            from gui.util.translator import baasTranslator
-            self._translator = baasTranslator
-        return self._translator
+        if self._translator is not None:
+            return self._translator
+        module = sys.modules.get("gui.util.translator")
+        return getattr(module, "baasTranslator", None)
 
     def get(self, key, default=None):
         self._init_config()
         value = getattr(self.config, key, default)
-        return self._get_translator().tr('ConfigTranslation', value)
+        translator = self._get_translator()
+        return translator.tr('ConfigTranslation', value) if translator is not None else value
 
     def has(self, key):
         self._init_config()
@@ -124,7 +126,9 @@ class ConfigSet:
 
     def set(self, key, value):
         self._init_config()
-        value = self._get_translator().undo(value)
+        translator = self._get_translator()
+        if translator is not None:
+            value = translator.undo(value)
         setattr(self.config, key, value)
         self.save()
         self.dynamic_update(key)

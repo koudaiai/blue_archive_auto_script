@@ -1,55 +1,43 @@
 """Schedule portrait matching; all coordinates and assets use 1280 x 720."""
-import csv
-import json
 import logging
 from functools import lru_cache
 from pathlib import Path
-import unicodedata
 
 import cv2
 import numpy as np
 
 from core.image import compare_image_rgb
+from core.student_catalog import display_name, load_catalog, name_index, normalize_name
 
 
 ASSET_DIR = Path(__file__).resolve().parents[1] / "src/images/lesson_students"
 # Battle Hoshino has two combat forms; either portrait identifies the same student.
-STUDENT_FORMS = {'10099': '10098'}
-
-
-def normalize_name(name):
-    return ''.join(c for c in unicodedata.normalize('NFKC', str(name)).casefold()
-                   if c.isalnum())
-
-
-@lru_cache(maxsize=1)
-def student_mapping_rows():
-    try:
-        with (ASSET_DIR / 'mapping.csv').open(encoding='utf-8-sig', newline='') as f:
-            return list(csv.DictReader(f))
-    except OSError as error:
-        logging.getLogger(__name__).warning('Lesson student mapping unavailable: %s', error)
-        return []
+STUDENT_FORMS = {student_id: row['lesson_id'] for student_id, row in load_catalog().items()
+                 if row.get('lesson_id')}
 
 
 @lru_cache(maxsize=1)
 def load_students():
     logger = logging.getLogger(__name__)
-    rows = student_mapping_rows()
     templates, aliases = {}, {}
-    for row in rows:
-        portrait_id = row['id']
-        student_id = STUDENT_FORMS.get(portrait_id, portrait_id)
-        template = cv2.imread(str(ASSET_DIR / (portrait_id + '.png')))
+    for portrait_id in load_catalog():
+        path = ASSET_DIR / (portrait_id + '.png')
+        if not path.is_file():
+            continue  # Catalog entries do not require lesson portrait assets.
+        template = cv2.imread(str(path))
         if template is None:
             logger.warning('Skipping missing lesson portrait: %s', portrait_id)
             continue
         templates[portrait_id] = template
-        for value in row.values():
-            if value:
-                name = normalize_name(value)
-                if aliases.setdefault(name, student_id) != student_id:
-                    aliases[name] = None  # Ambiguous names require an explicit ID.
+    available = {STUDENT_FORMS.get(portrait_id, portrait_id) for portrait_id in templates}
+    for name, portrait_ids in name_index().items():
+        candidates = {STUDENT_FORMS.get(portrait_id, portrait_id) for portrait_id in portrait_ids}
+        if len(candidates) == 1:
+            student_id = next(iter(candidates))
+            if student_id in available:
+                aliases[name] = student_id
+        else:
+            aliases[name] = None
     heart = cv2.imread(str(ASSET_DIR / 'heart.png'), cv2.IMREAD_UNCHANGED)
     if heart is None or heart.shape != (27, 29, 4):
         logger.warning('Lesson heart overlay missing or invalid; specified students disabled')
@@ -57,27 +45,14 @@ def load_students():
     return templates, aliases, heart
 
 
-@lru_cache(maxsize=1)
-def english_student_names():
-    from core.config.default_config import STATIC_DEFAULT_CONFIG
-    return {normalize_name(row['Global_name']): normalize_name(row['JP_name'])
-            for row in json.loads(STATIC_DEFAULT_CONFIG)['student_names']
-            if row.get('Global_name') and row.get('JP_name')}
-
-
 def resolve_student(name):
-    aliases = load_students()[1]
-    name = normalize_name(name)
-    if name in aliases:
-        return aliases[name]
-    # English names are only a compatibility layer; the portrait mapping stays authoritative.
-    return aliases.get(english_student_names().get(name))
+    return load_students()[1].get(normalize_name(name))
 
 
 @lru_cache(maxsize=1)
 def student_display_names():
-    return {STUDENT_FORMS.get(row['id'], row['id']): row['cn_name'] or row['jp_name'] or row['id']
-            for row in student_mapping_rows()}
+    students = {STUDENT_FORMS.get(student_id, student_id) for student_id in load_catalog()}
+    return {student_id: display_name(student_id) for student_id in students}
 
 
 def detect_students(frame, region, relationship_count):

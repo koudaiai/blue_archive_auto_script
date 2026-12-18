@@ -70,7 +70,7 @@ def to_cafe(self, skip_first_screenshot=False):
         'relationship_rank_up': (640, 360)
     }
     img_possibles.update(picture.GAME_ONE_TIME_POP_UPS[self.server])
-    picture.co_detect(self, 'cafe', rgb_possibles, 'cafe_menu', img_possibles, skip_first_screenshot)
+    picture.co_detect(self, None, rgb_possibles, 'cafe_menu', img_possibles, skip_first_screenshot)
 
 
 def to_no2_cafe(self):
@@ -459,17 +459,15 @@ def invite_girl(self, no=1):
                 self,
                 'cafe_invite-student-button',
                 search_button_region,
-                threshold=0.8
+                0.8,
+                None,
+                (5, 5)
             )
             if len(all_position) == 0:
                 self.logger.warning("Can't Find Any Invite Student Button.")
                 break
-            all_position = merge_nearby_coordinates(all_position, 10, 10)
             detected_name = []
-            for pos in all_position:
-                x_coords = [coord[0] for coord in pos]
-                y_coords = [coord[1] for coord in pos]
-                p = (median(x_coords), median(y_coords))
+            for p in all_position:
                 ocr_region = (
                     p[0] + ocr_region_offsets[0],
                     p[1] + ocr_region_offsets[1],
@@ -631,13 +629,13 @@ def get_invitation_ticket_next_time(self):
             candidates='0123456789:'
         )
         if res.count(":") != 2:
-            return None
-        res = res.split(":")
-        for j in range(0, len(res)):
-            if res[j][0] == "0":
-                res[j] = res[j][1:]
+            continue
+        parts = res.split(":")
         try:
-            return int(res[0]) * 3600 + int(res[1]) * 60 + int(res[2])
+            hours, minutes, seconds = int(parts[0]), int(parts[1]), int(parts[2])
         except ValueError:
-            pass
-    return 0
+            continue
+        if 0 <= hours <= 24 and 0 <= minutes < 60 and 0 <= seconds < 60:
+            return hours * 3600 + minutes * 60 + seconds
+    self.logger.warning("Failed to recognize invitation ticket cooldown time.")
+    return None

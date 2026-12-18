@@ -55,7 +55,7 @@ class OcrEvidenceTests(unittest.TestCase):
 
     def test_three_regions_share_original_720p_frame(self):
         original = self.baas.latest_img_array.copy()
-        for name, region in [('AP', (485, 23, 586, 54)), ('Credit Points', (699, 20, 832, 52)), ('Pyroxene', (871, 25, 967, 52))]:
+        for name, region in [('AP', (485, 23, 586, 54)), ('Credit Points', (671, 20, 819, 52)), ('Pyroxene', (871, 25, 967, 52))]:
             result = self.ocr.get_region_res(self.baas, region, log_info=name)
             self.assertEqual(result, '123')
         evidence = self.finish()
@@ -143,7 +143,7 @@ class OcrEvidenceTests(unittest.TestCase):
     def test_integer_and_raw_apis_do_not_duplicate_nested_calls(self):
         self.assertEqual(self.ocr.recognize_int(self.baas, (10, 10, 100, 40), 'Count'), 123)
         result = self.ocr.get_region_raw_res(self.baas.latest_img_array, (10, 10, 100, 40))
-        self.assertEqual(json.loads(result)['text'], '123')
+        self.assertEqual(result['text'], '123')
         self.assertEqual(self.finish()['calls'], 2)
 
 

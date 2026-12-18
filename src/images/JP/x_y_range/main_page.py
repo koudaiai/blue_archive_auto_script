@@ -15,12 +15,13 @@ x_y_range = {
     'full-notice': (400, 280, 880, 390),
     'net-work-unstable': (405, 269, 875, 337),
     'draw-card-point-exchange-to-stone-piece-notice': (378, 220, 892, 291),
+    'account-transfer-notice': (416, 121, 863, 157),
+    'fieldwork-notice': (734, 200, 1018, 295),
 
     'purchase-pyroxenes-menu': (106, 10, 237, 38),
 
     'purchase-pyroxenes-general-selected-1': (41, 237, 154, 264),
     'purchase-pyroxenes-general-selected-2': (41, 304, 154, 331),
-    'purchase-pyroxenes-daily-selected': (854, 90, 924, 109),
 
     'purchase-pyroxenes-daily-free-purchasable': (304, 314, 452, 331),
     'purchase-pyroxenes-daily-free-non-purchasable': (304, 314, 452, 331),
