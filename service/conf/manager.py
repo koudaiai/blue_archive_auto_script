@@ -12,6 +12,7 @@ from typing import Any, Dict, Iterable, List, Optional, Union
 from watchfiles import Change, awatch
 
 from core.config.json_file import write_json_atomic
+from core.utils import is_android_runtime
 from deploy.installer.const import normalize_update_channel
 from service.types import PatchOperation, SyncPushPayload
 from service.android_modes import ANDROID_LOCAL_METHOD
@@ -126,7 +127,7 @@ class ConfigManager:
 
     @staticmethod
     def _normalize_android_config(data: Any) -> Any:
-        if os.getenv("BAAS_ANDROID", "").lower() not in {"1", "true", "yes", "on"}:
+        if not is_android_runtime():
             return data
         if not isinstance(data, dict):
             return data
@@ -502,16 +503,28 @@ class ConfigManager:
 
         await self.scan_once()
         self._config_root.mkdir(exist_ok=True)
-        watch_paths = [self._config_root]
         setup_toml = self._root / "setup.toml"
-        if setup_toml.exists():
-            watch_paths.append(setup_toml)
 
-        try:
-            async for changes in awatch(*watch_paths, recursive=True):
+        async def watch_config() -> None:
+            async for changes in awatch(self._config_root, recursive=True):
                 await self._handle_watch_batch(changes)
-        except asyncio.CancelledError:
-            raise
+
+        async def watch_setup() -> None:
+            # Follow the directory entry across replacements and first creation.
+            # Do not recursively watch the entire project tree.
+            async for changes in awatch(
+                self._root, recursive=False,
+                watch_filter=lambda _change, path: Path(path) == setup_toml,
+            ):
+                await self._handle_watch_batch(changes)
+
+        watchers = [asyncio.create_task(watch_config()), asyncio.create_task(watch_setup())]
+        try:
+            await asyncio.gather(*watchers)
+        finally:
+            for watcher in watchers:
+                watcher.cancel()
+            await asyncio.gather(*watchers, return_exceptions=True)
 
     async def _handle_watch_batch(self, changes: Iterable[tuple[Change, str]]) -> None:
         watch_dirs = [

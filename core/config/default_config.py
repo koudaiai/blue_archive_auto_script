@@ -396,6 +396,8 @@ DEFAULT_CONFIG = """
     "push_serverchan":"",
     "push_feishu": "",
     "push_wecom": "",
+    "push_gotify_url": "",
+    "push_gotify_token": "",
     "push_telegram_bot_token": "",
     "push_telegram_chat_id": "",
     "push_telegram_proxy": "",
@@ -483,8 +485,11 @@ DEFAULT_CONFIG = """
         0,
         0,
         0,
+        0,
+        0,
         0
     ],
+    "TacticalChallengeShopCatalog": [],
     "CommonShopRefreshTime": "0",
     "CommonShopList": [
         0,
@@ -502,8 +507,17 @@ DEFAULT_CONFIG = """
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
     ],
+    "CommonShopCatalog": [],
     "clear_friend_white_list": [],
     "clear_friend_level_limit": -1,
     "clear_friend_last_login_time_days": -1,
@@ -3584,7 +3598,7 @@ STATIC_DEFAULT_CONFIG = '''
         ]
     },
     "current_game_activity": {
-        "CN": "ForWhomTheArtIsForTheFateofDecorativePaintingandAesthetics",
+        "CN": "JP_2025_10_22",
         "Global": "DiveIntoOcean",
         "JP": "ForWhomTheArtIsForTheFateofDecorativePaintingandAesthetics"
     },
